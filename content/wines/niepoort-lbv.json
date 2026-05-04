@@ -1,0 +1,80 @@
+{
+  "slug": "niepoort-lbv",
+  "name": "Niepoort Late Bottled Vintage Port",
+  "producer": "Niepoort",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 18,
+    "high": 24
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/niepoort-lbv.png",
+  "tastingNotes": {
+    "appearance": "Deep purple-ruby with a vivid magenta edge",
+    "nose": "Wild blackberry, fresh herbs, crushed stone, dark floral notes, black olive tapenade",
+    "palate": "Vibrant and precise — dark cherry, pomegranate, graphite, wild thyme, refined tannins with mineral backbone",
+    "finish": "Medium-long with distinctive mineral lift and herbal freshness"
+  },
+  "flavorProfile": [
+    "wild blackberry",
+    "crushed stone",
+    "dark cherry",
+    "herbs",
+    "pomegranate"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Grilled lamb with herbs",
+    "Aged Gouda",
+    "Olive tapenade bruschetta",
+    "Dark berry tarts"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Niepoort's Late Bottled Vintage Port is an LBV with a difference. Where most wines in this category aim for straightforward fruit and sweetness, Niepoort's version brings the house's artisanal philosophy and terroir-driven approach to a wine that manages to be both accessible and intellectually stimulating. It is an LBV for thinking drinkers.\n\nThe nose is distinctively Niepoort. Wild blackberry and fresh herbs are joined by crushed stone, dark floral notes, and an intriguing black olive tapenade quality that you simply do not find in other LBVs. On the palate, the wine is vibrant and precise, with dark cherry and pomegranate providing fruit, graphite and wild thyme adding savory complexity, and refined tannins maintaining structure over a mineral backbone.\n\nThe finish is medium-long with a distinctive mineral lift and herbal freshness that sets this apart from the category standard. Where most LBVs fade into warmth and sweetness, Niepoort's finishes with energy and precision.\n\nNiepoort's LBV is the most interesting wine in its category. It may not have the crowd-pleasing richness of Graham's or the volume of Taylor's, but its individuality and quality make it a compelling choice for anyone who wants more from their everyday port. This is what happens when an artisan winemaker applies serious attention to a category that many houses treat as an afterthought.",
+  "whyWeLoveIt": "An artisanal LBV that brings terroir expression and intellectual depth to a category that rarely offers either.",
+  "producerInfo": "Niepoort is a small, family-owned port house founded in 1842. Under the visionary leadership of Dirk Niepoort, the house applies the same artisanal, terroir-focused approach to their LBV as to their finest vintage ports. The result is an LBV of uncommon character and distinction.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/niepoort-lbv-port/123030",
+      "price": 19.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/niepoort-lbv-port",
+      "price": 18.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NIEPLBV",
+      "price": 21.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Why does Niepoort LBV taste different from other LBVs?",
+      "answer": "Niepoort takes an artisanal approach, using grapes from older vine vineyards and employing more traditional winemaking methods. Dirk Niepoort prioritizes terroir expression over commercial consistency, resulting in wines with more individuality and complexity than the mass-market LBVs."
+    },
+    {
+      "question": "Is Niepoort LBV unfiltered?",
+      "answer": "Niepoort has historically produced unfiltered LBV, which can throw sediment and benefits from decanting. Check the label of your specific bottle, as practices may vary between vintages."
+    },
+    {
+      "question": "Where can I find Niepoort LBV?",
+      "answer": "As a smaller producer, Niepoort's LBV is less widely available than Graham's or Taylor's. Look for it at specialty wine shops and online retailers. It is worth seeking out for its distinctive character."
+    }
+  ],
+  "relatedWines": [
+    "grahams-lbv",
+    "quinta-do-noval-lbv",
+    "niepoort-10-year-tawny",
+    "niepoort-ruby-port"
+  ],
+  "awards": [],
+  "metaTitle": "Niepoort LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Niepoort Late Bottled Vintage Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

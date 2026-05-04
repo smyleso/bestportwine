@@ -1,0 +1,79 @@
+{
+  "slug": "dows-fine-ruby",
+  "name": "Dow's Fine Ruby Port",
+  "producer": "Dow's",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 85,
+  "priceRange": {
+    "low": 9,
+    "high": 12
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-fine-ruby.png",
+  "tastingNotes": {
+    "appearance": "Bright ruby with a clear, youthful rim",
+    "nose": "Red cherry, strawberry, plum jam, light vanilla, and a subtle peppery note",
+    "palate": "Clean and direct — red fruit, cherry, milk chocolate, soft tannins, and a hint of spice",
+    "finish": "Short to medium, clean with lingering cherry and gentle warmth"
+  },
+  "flavorProfile": [
+    "red cherry",
+    "strawberry",
+    "plum",
+    "vanilla",
+    "milk chocolate"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Chocolate covered strawberries",
+    "Brie cheese",
+    "Victoria sponge",
+    "Mixed nuts"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Dow's Fine Ruby Port is a dependable everyday ruby that carries the hallmarks of the Dow's house style — a touch drier and more structured than some of its peers, with a clean, direct character that avoids cloying sweetness. It is not a wine that demands attention, but it consistently delivers honest value.\n\nThe nose offers red cherry, strawberry, and plum jam with light vanilla and a subtle peppery note that hints at the Dow's signature drier style. On the palate, the wine is clean and direct, with red fruit and cherry forming the core, milk chocolate adding roundness, and soft tannins providing just enough structure. The drier lean keeps it from feeling heavy.\n\nThe finish is short to medium, clean, and warm, with lingering cherry. It does not overstay its welcome, which is actually a virtue in a fine ruby — the wine does not fatigue the palate.\n\nDow's Fine Ruby is the kind of bottle that earns its place through reliability rather than excitement. It is a solid choice for those who prefer their port on the drier side and want an everyday option that does not break the bank. It works particularly well with lighter desserts and soft cheeses, where its restrained sweetness complements rather than overwhelms.",
+  "whyWeLoveIt": "Dow's characteristic dry edge applied to fine ruby — clean, honest, and a cut above most wines at this price.",
+  "producerInfo": "Dow's was founded in 1798 and is one of the most respected names in port, known for a style that is drier and more tannic than most of its peers. The house owns Quinta do Bomfim and Quinta da Senhora da Ribeira, two of the finest estates in the Douro Valley. Dow's is part of the Symington Family Estates.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-fine-ruby-port/123034",
+      "price": 10.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-fine-ruby-port",
+      "price": 9.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWFRBY",
+      "price": 11.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Dow's Fine Ruby a good first port?",
+      "answer": "Yes, especially if you tend to prefer drier wines. Dow's house style has a drier, more structured character than many port houses, which makes their fine ruby a good entry point for wine drinkers who are wary of overly sweet dessert wines."
+    },
+    {
+      "question": "What is the difference between fine ruby and reserve ruby?",
+      "answer": "Fine ruby is the entry-level category, made from younger wines with shorter aging. Reserve ruby uses higher-quality base wines and spends longer in cask, resulting in more depth and complexity. Fine rubies are simpler and more fruit-forward, while reserve rubies offer greater richness."
+    },
+    {
+      "question": "Can I cook with Dow's Fine Ruby?",
+      "answer": "Absolutely. Fine ruby ports make excellent cooking wines. They work well in chocolate-based sauces, berry reductions for game meats, and as a deglazing liquid for pan sauces. Their fruit-forward character and sweetness add depth to many dishes."
+    }
+  ],
+  "relatedWines": [
+    "sandeman-ruby-port",
+    "cockburns-fine-ruby",
+    "warres-heritage-ruby"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's Fine Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's Fine Ruby Port. 85/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

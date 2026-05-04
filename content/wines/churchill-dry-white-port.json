@@ -1,0 +1,80 @@
+{
+  "slug": "churchill-dry-white-port",
+  "name": "Churchill's Dry White Port",
+  "producer": "Churchill's",
+  "category": "white-port",
+  "subcategory": "dry",
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 14,
+    "high": 20
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/churchill-dry-white-port.png",
+  "tastingNotes": {
+    "appearance": "Pale straw-gold with green tints",
+    "nose": "Fresh citrus, white peach, almond blossom, subtle honeyed note, lemon zest",
+    "palate": "Crisp and dry — green apple, quince, toasted almond, mineral freshness, zesty acidity",
+    "finish": "Clean and dry with a refreshing citrus-almond character and slight bitter edge"
+  },
+  "flavorProfile": [
+    "citrus",
+    "white peach",
+    "almond",
+    "green apple",
+    "quince"
+  ],
+  "body": "medium",
+  "sweetness": "dry",
+  "foodPairings": [
+    "Almonds and olives",
+    "Grilled prawns",
+    "Goat cheese salad",
+    "Tonic water (Port & Tonic)"
+  ],
+  "servingTemp": "8-10°C",
+  "review": "Churchill's Dry White Port is widely considered the benchmark for the dry white port category. Where many white ports are cloyingly sweet, Churchill's takes the opposite approach, producing a genuinely dry, refreshing wine that works beautifully as an aperitif. It is the wine that put white port on the map for a new generation of drinkers.\n\nThe nose is bright and inviting, with fresh citrus, white peach, and almond blossom joined by a subtle honeyed note and lemon zest. There is a freshness here that immediately signals this is not the sweet white port of older generations. On the palate, the wine is crisp and properly dry, with green apple, quince, and toasted almond providing a balanced flavor profile. The mineral freshness and zesty acidity give it a vibrancy that makes it extremely drinkable.\n\nThe finish is clean and dry with a refreshing citrus-almond character and a slight bitter edge that adds complexity. It is a finish that demands a second sip, particularly when the wine is served well-chilled.\n\nChurchill's Dry White Port is a revelation for anyone who thinks port is only for after dinner. Served ice-cold on its own or mixed with tonic water and a sprig of mint for the classic Port and Tonic, it is one of the most refreshing aperitifs available.",
+  "whyWeLoveIt": "The wine that proved white port could be dry, elegant, and genuinely refreshing — perfect for a Port and Tonic.",
+  "producerInfo": "Churchill's was founded in 1981 by Johnny Graham, making it one of the newest port houses. Despite its youth, the house has quickly earned a reputation for quality, particularly for their dry white port, which is considered the category benchmark.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/churchills-dry-white-port/123047",
+      "price": 16.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/churchills-dry-white-port",
+      "price": 15
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00CHURDWP",
+      "price": 18.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is a Port and Tonic?",
+      "answer": "A Port and Tonic is the Portuguese take on the gin and tonic. Fill a large wine glass with ice, add a measure of dry white port, top with quality tonic water, and garnish with a sprig of mint or a slice of lemon. It is hugely popular in Portugal and increasingly worldwide."
+    },
+    {
+      "question": "Is Churchill's Dry White Port actually dry?",
+      "answer": "Yes, genuinely dry. Unlike many white ports that carry residual sweetness despite dry labels, Churchill's is properly dry with crisp acidity."
+    },
+    {
+      "question": "Should I serve Churchill's Dry White Port chilled?",
+      "answer": "Absolutely. Serve it well-chilled at 8-10 degrees Celsius. Unlike red ports, dry white port is at its best ice-cold."
+    }
+  ],
+  "relatedWines": [
+    "taylors-chip-dry-white",
+    "niepoort-dry-white-port",
+    "ramos-pinto-white-port",
+    "kopke-white-port"
+  ],
+  "awards": [],
+  "metaTitle": "Churchill's Dry White Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Churchill's Dry White Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

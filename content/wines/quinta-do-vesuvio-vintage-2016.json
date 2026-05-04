@@ -1,0 +1,79 @@
+{
+  "slug": "quinta-do-vesuvio-vintage-2016",
+  "name": "Quinta do Vesuvio Vintage Port 2016",
+  "producer": "Quinta do Vesuvio",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2016,
+  "rating": 93,
+  "priceRange": {
+    "low": 65,
+    "high": 95
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/quinta-do-vesuvio-vintage-2016.png",
+  "tastingNotes": {
+    "appearance": "Dense, dark purple with a narrow ruby rim",
+    "nose": "Black fig, wild bramble, crushed rock, garrigue, eucalyptus, dark olive",
+    "palate": "Powerful and rugged — blackberry, dried plum, schist minerality, rosemary, robust tannins",
+    "finish": "Long with wild, herbaceous character and impressive mineral drive"
+  },
+  "flavorProfile": [
+    "black fig",
+    "wild bramble",
+    "schist",
+    "garrigue",
+    "dried plum"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared for decades",
+    "Grilled lamb (when mature)",
+    "Strong aged cheeses"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Quinta do Vesuvio's 2016 Vintage Port is a wild, terroir-driven wine from one of the most storied estates in the Douro Superior. Vesuvio is a colossal property by Douro standards, with its own granitic lagares where the grapes are still trodden by foot. The resulting wines have a character that is unmistakably their own — rugged, mineral, and deeply connected to the landscape.\n\nThe nose is evocative and complex. Black fig and wild bramble lead, followed by crushed rock, garrigue, eucalyptus, and dark olive. This is a wine that smells like the Douro Superior looks — wild, sun-scorched, and ancient. On the palate, the power is immediate. Blackberry and dried plum are set against schist minerality and rosemary, with robust tannins that carry genuine grip. This is not a wine that flatters in youth; it demands time.\n\nThe finish is long with a wild, herbaceous character and impressive mineral drive. The tannins are firm but not harsh, and there is an energy to the wine that suggests significant aging potential. The mineral backbone provides a foundation that will support decades of evolution.\n\nQuinta do Vesuvio 2016 is a vintage port for those who appreciate terroir expression and individuality. It lacks the polished refinement of Taylor's or the seductive richness of Fonseca, but its rugged authenticity is compelling in its own right. This is a wine from a specific place, and that place is writ large in every sip.",
+  "whyWeLoveIt": "A wild, terroir-driven vintage port from one of the Douro's most legendary estates, where the landscape speaks through the wine.",
+  "producerInfo": "Quinta do Vesuvio is one of the legendary estates of the Douro Valley, located in the remote Douro Superior. The property is vast by Douro standards, with traditional granite lagares where grapes are still trodden by foot. Owned by the Symington Family Estates, Vesuvio maintains its independence as a single-quinta label, producing wines of distinctive character and terroir expression.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/quinta-do-vesuvio-vintage-2016/123022",
+      "price": 69.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/quinta-do-vesuvio-vintage-2016",
+      "price": 68
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00VESUV16",
+      "price": 79.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Are Vesuvio's grapes really still trodden by foot?",
+      "answer": "Yes. Quinta do Vesuvio maintains traditional granite lagares where grapes are trodden by foot during the harvest. This traditional method is considered by many to produce the finest extraction of color, tannin, and flavor from the grapes, and it is one of the things that makes Vesuvio wines distinctive."
+    },
+    {
+      "question": "How is Quinta do Vesuvio different from Dow's or Graham's?",
+      "answer": "While all three are owned by the Symington family, Vesuvio is a single-quinta wine — all grapes come from the one estate. Dow's and Graham's blend from multiple quintas. This gives Vesuvio a more distinctive terroir character but less of the blending complexity that defines the house styles."
+    },
+    {
+      "question": "Is Quinta do Vesuvio good value?",
+      "answer": "Excellent value. As a single-quinta vintage port, it typically costs less than the top house releases (Taylor's, Graham's, Fonseca) while offering genuine quality and unique character. For collectors, it represents one of the best entry points into serious vintage port collecting."
+    }
+  ],
+  "relatedWines": [
+    "dows-vintage-2016",
+    "grahams-vintage-2016",
+    "warres-vintage-2016",
+    "croft-vintage-2017"
+  ],
+  "awards": [],
+  "metaTitle": "Quinta do Vesuvio 2016 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Quinta do Vesuvio 2016 Vintage Port. 93/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

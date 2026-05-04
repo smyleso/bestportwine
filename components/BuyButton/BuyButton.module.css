@@ -1,0 +1,65 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.heading {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.link:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-glow);
+}
+
+.retailer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.retailerName {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.retailerPrice {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--wine-stain);
+}
+
+.buyText {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: #FFFFFF;
+  background: var(--wine-stain);
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  transition: background var(--transition-fast);
+}
+
+.link:hover .buyText {
+  background: var(--burgundy);
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "andresen-colheita-2003",
+  "name": "Andresen Colheita 2003",
+  "producer": "Andresen",
+  "category": "colheita-port",
+  "subcategory": null,
+  "year": 2003,
+  "rating": 90,
+  "priceRange": {
+    "low": 28,
+    "high": 45
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/andresen-colheita-2003.png",
+  "tastingNotes": {
+    "appearance": "Light amber-gold with a bright, clear rim",
+    "nose": "Toasted cashew, caramel, dried peach, vanilla, light citrus, and a subtle floral note",
+    "palate": "Elegant and lighter-bodied — almond brittle, dried apricot, honey, light cinnamon, with a clean, fresh acidity",
+    "finish": "Medium, clean and precise with lingering nut, citrus, and a gentle warmth"
+  },
+  "flavorProfile": [
+    "cashew",
+    "caramel",
+    "dried peach",
+    "almond",
+    "honey"
+  ],
+  "body": "medium",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Lemon tart",
+    "Manchego cheese",
+    "Almond biscotti",
+    "Fresh figs with honey"
+  ],
+  "servingTemp": "10-12°C",
+  "review": "Andresen Colheita 2003 is a lighter, more delicate expression of the colheita style from one of the lesser-known Portuguese port houses. Where the big names tend to favor concentration and power, Andresen delivers a wine of finesse and restraint that has its own quiet appeal.\n\nThe nose is pleasant and inviting, with toasted cashew, caramel, and dried peach forming a lighter tawny profile, complemented by vanilla, light citrus, and a subtle floral note. It is less intense than colheitas from houses like Graham's or Kopke, but there is a freshness and clarity that is attractive in its own right. On the palate, the wine is elegant and lighter-bodied, with almond brittle, dried apricot, honey, and light cinnamon. The acidity is clean and well-judged, giving the wine a freshness that makes it surprisingly versatile with food.\n\nThe finish is medium-length, clean and precise, with lingering nut, citrus, and a gentle warmth. It does not have the extraordinary depth of the top colheitas, but its restraint and precision are genuine qualities rather than limitations.\n\nAndresen Colheita 2003 is the colheita for warm-weather sipping. Its lighter body and fresh acidity make it excellent served well-chilled as an aperitif or alongside lighter desserts. At its price point, it offers a genuine single-harvest tawny experience without requiring a significant investment, making it an ideal introduction for curious drinkers.",
+  "whyWeLoveIt": "A lighter, more delicate colheita that excels as a chilled aperitif — proof that tawny port can be refreshing.",
+  "producerInfo": "J.H. Andresen is a Portuguese port house founded in 1845 by Joao Henrique Andresen. While less internationally known than the major British-founded houses, Andresen has maintained a strong reputation in the Portuguese market and among port enthusiasts for their well-made aged tawnies and colheitas. The house has been family-owned for its entire history and maintains significant reserves of aged wines.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/andresen-colheita-2003/123044",
+      "price": 33.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/andresen-colheita-2003",
+      "price": 30
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00ANDRCL03",
+      "price": 39.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Who is Andresen?",
+      "answer": "J.H. Andresen is a Portuguese port house founded in 1845, less well-known internationally than the major British-founded houses but respected among port enthusiasts for their aged tawnies and colheitas. The house has remained family-owned throughout its history, which is relatively rare in the port industry."
+    },
+    {
+      "question": "Why is Andresen Colheita 2003 less expensive than other colheitas?",
+      "answer": "Andresen's lower price reflects the house's lesser brand recognition rather than a lack of quality. As a smaller, Portuguese-owned house without the marketing budgets of the major firms, Andresen's wines tend to be priced more competitively. This makes them excellent value for drinkers who prioritize what is in the bottle over the label."
+    },
+    {
+      "question": "Should I serve Andresen Colheita 2003 chilled?",
+      "answer": "Yes. This colheita is particularly well-suited to being served well-chilled, at around 10-12 degrees Celsius. Its lighter body and fresh acidity are enhanced by cooler serving temperatures, making it an excellent warm-weather port and a surprisingly effective aperitif."
+    }
+  ],
+  "relatedWines": [
+    "barros-colheita-2000",
+    "niepoort-colheita-2005",
+    "dows-colheita-2002"
+  ],
+  "awards": [],
+  "metaTitle": "Andresen Colheita 2003 Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Andresen Colheita 2003 port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

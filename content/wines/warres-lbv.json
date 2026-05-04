@@ -1,0 +1,80 @@
+{
+  "slug": "warres-lbv",
+  "name": "Warre's Late Bottled Vintage Port",
+  "producer": "Warre's",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 89,
+  "priceRange": {
+    "low": 15,
+    "high": 20
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/warres-lbv.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-garnet with a purple tinge",
+    "nose": "Ripe plum, blackberry, sweet spice, floral violet, hint of cocoa",
+    "palate": "Smooth and balanced — dark cherry, raspberry, milk chocolate, gentle tannins, floral perfume",
+    "finish": "Medium with a soft, perfumed quality and gentle warmth"
+  },
+  "flavorProfile": [
+    "plum",
+    "blackberry",
+    "milk chocolate",
+    "violet",
+    "raspberry"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Raspberry brownies",
+    "Brie with fig jam",
+    "Roast duck",
+    "Berry crumble"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Warre's Late Bottled Vintage Port is a smooth, perfumed LBV that captures the house's elegant, floral style in an accessible format. Where Graham's LBV impresses with richness and Taylor's with structure, Warre's charms with balance and refinement. It is an LBV that prioritizes drinkability.\n\nThe nose offers ripe plum and blackberry alongside sweet spice, floral violet, and a hint of cocoa. The floral character is distinctively Warre's, adding a graceful dimension that elevates the wine above simple fruitiness. On the palate, the wine is smooth and balanced, with dark cherry, raspberry, and milk chocolate forming an approachable core. The tannins are gentle, and a floral perfume carries through the mid-palate.\n\nThe finish is medium in length with a soft, perfumed quality and gentle warmth. It is a conclusion that invites another sip rather than demanding contemplation.\n\nWarre's LBV is the ideal choice for those who find some LBVs too intense or tannic. Its smooth, balanced profile makes it one of the most immediately enjoyable wines in the category, and its versatility with food is excellent. This is a port that will please everyone at the table, from the enthusiast to the newcomer.",
+  "whyWeLoveIt": "Warre's trademark elegance produces the smoothest, most refined LBV on the market.",
+  "producerInfo": "Warre's is the oldest British port house, established in 1670. The house is known for an elegant, perfumed style that sets it apart from the more powerful or austere offerings of its peers. Part of the Symington Family Estates, Warre's applies careful attention to their LBV, producing a wine that reflects the house style at every level.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/warres-lbv-port/123027",
+      "price": 16.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/warres-lbv-port",
+      "price": 15.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00WARRLBV",
+      "price": 18.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Warre's LBV sweet?",
+      "answer": "It has moderate sweetness, typical for LBV port. However, Warre's style balances the sweetness with good acidity and gentle tannins, preventing it from feeling cloying. It is sweeter than Taylor's LBV but less sweet than some mass-market options."
+    },
+    {
+      "question": "Can I serve Warre's LBV slightly chilled?",
+      "answer": "While LBV is traditionally served at room temperature or slightly below, Warre's lighter, more elegant style can work with a slight chill (around 14-16°C). This can enhance the refreshing qualities, especially in warmer weather."
+    },
+    {
+      "question": "How does Warre's LBV compare to their Otima Tawny?",
+      "answer": "They are quite different experiences. The LBV is a ruby-style port with dark fruit and structure, while the Otima is a tawny with caramel, nut, and dried fruit character. Both are excellent, but they serve different occasions and food pairings."
+    }
+  ],
+  "relatedWines": [
+    "grahams-lbv",
+    "fonseca-lbv",
+    "warres-vintage-2016",
+    "warres-otima-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Warre's LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Warre's Late Bottled Vintage Port. 89/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

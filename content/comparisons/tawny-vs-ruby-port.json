@@ -1,0 +1,107 @@
+{
+  "slug": "tawny-vs-ruby-port",
+  "title": "Tawny Port vs Ruby Port: What's the Difference?",
+  "metaTitle": "Tawny vs Ruby Port — Key Differences Explained",
+  "metaDescription": "Tawny vs Ruby port compared side by side. Learn the differences in production, flavor, aging, price, and when to choose each style.",
+  "introduction": "<p>Tawny and Ruby are the two most popular styles of port wine, yet they couldn't be more different in character. While both start from the same Douro Valley grapes, their aging and production paths diverge dramatically — resulting in wines with completely different flavors, colors, and ideal serving occasions.</p><p>Understanding the difference between tawny and ruby port is the first step to becoming a confident port wine drinker. Here's how they compare across every important dimension.</p>",
+  "items": ["Tawny Port", "Ruby Port"],
+  "criteria": [
+    {
+      "name": "Color",
+      "description": "Visual appearance",
+      "values": {
+        "Tawny Port": "Amber to golden-brown, lighter with age",
+        "Ruby Port": "Deep ruby-red to garnet, vibrant"
+      }
+    },
+    {
+      "name": "Aging",
+      "description": "How they mature",
+      "values": {
+        "Tawny Port": "Oxidative aging in small oak barrels (pipes) for years or decades",
+        "Ruby Port": "Minimal aging in large vats or tanks, preserving fruit"
+      }
+    },
+    {
+      "name": "Flavor Profile",
+      "description": "Primary taste characteristics",
+      "values": {
+        "Tawny Port": "Caramel, butterscotch, nuts, dried fruit, orange peel",
+        "Ruby Port": "Dark berries, plum, cherry, chocolate, spice"
+      }
+    },
+    {
+      "name": "Body",
+      "description": "Weight and texture",
+      "values": {
+        "Tawny Port": "Medium to medium-full, silky",
+        "Ruby Port": "Medium-full to full, rich"
+      }
+    },
+    {
+      "name": "Serving Temperature",
+      "description": "Ideal temperature",
+      "values": {
+        "Tawny Port": "Slightly chilled: 12-14°C (54-57°F)",
+        "Ruby Port": "Room temperature or slightly cool: 16-18°C (61-64°F)"
+      }
+    },
+    {
+      "name": "Decanting",
+      "description": "Whether you need to decant",
+      "values": {
+        "Tawny Port": "No decanting needed",
+        "Ruby Port": "Usually not needed (reserve rubies benefit from brief aeration)"
+      }
+    },
+    {
+      "name": "After Opening",
+      "description": "How long it lasts",
+      "values": {
+        "Tawny Port": "4-6 weeks (already oxidized, stable)",
+        "Ruby Port": "1-2 weeks (fresher style, deteriorates faster)"
+      }
+    },
+    {
+      "name": "Price Range",
+      "description": "Typical cost",
+      "values": {
+        "Tawny Port": "$18-200+ (10yr: $18-30, 20yr: $30-55, 30yr: $75-115, 40yr: $150+)",
+        "Ruby Port": "$9-20 (fine ruby: $9-14, reserve: $13-20)"
+      }
+    },
+    {
+      "name": "Best Food Pairings",
+      "description": "What to eat alongside",
+      "values": {
+        "Tawny Port": "Creme brulee, pecan pie, Stilton, dried fruits, caramel desserts",
+        "Ruby Port": "Chocolate cake, blue cheese, berry desserts, dark chocolate"
+      }
+    },
+    {
+      "name": "Best For",
+      "description": "Ideal occasions",
+      "values": {
+        "Tawny Port": "After dinner sipping, meditation wine, gifts, special occasions",
+        "Ruby Port": "Casual enjoyment, cocktails, party wine, everyday dessert wine"
+      }
+    }
+  ],
+  "verdict": "<p>If you prefer <strong>rich fruit flavors</strong> and want something straightforward and approachable, <strong>Ruby Port</strong> is your style. It's more affordable, requires no fuss, and delivers immediate berry-chocolate satisfaction.</p><p>If you prefer <strong>complexity and nuance</strong> — butterscotch, nuts, dried fruit, layers of aged character — <strong>Tawny Port</strong> is the choice. Aged tawnies (10, 20, 30 year) are among the world's great wines and offer extraordinary value compared to similarly aged spirits and wines.</p><p>Our recommendation for most people: start with a <strong>10 Year Tawny</strong> like Graham's or Taylor's. It's affordable ($18-30), universally delicious, and opens the door to a world of exceptional aged ports.</p>",
+  "faq": [
+    {
+      "question": "Is tawny port better than ruby port?",
+      "answer": "Neither is objectively better — they're different styles for different tastes. Tawny offers nutty complexity from barrel aging, while ruby delivers vibrant fruit. Aged tawnies (10-40 year) are generally considered more premium than standard rubies, but a great reserve ruby can rival a good tawny."
+    },
+    {
+      "question": "Which port should I try first?",
+      "answer": "A 10 Year Tawny is an excellent starting point — it's affordable, widely available, and immediately appealing with its butterscotch and nut flavors. If you prefer bold fruit, start with a reserve ruby like Graham's Six Grapes."
+    },
+    {
+      "question": "Can you mix tawny and ruby port?",
+      "answer": "While blending them isn't traditional, there's no rule against it. However, each style is crafted to be enjoyed on its own. Try them side by side to discover your preference."
+    }
+  ],
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

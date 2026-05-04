@@ -1,0 +1,79 @@
+{
+  "slug": "dows-vintage-2016",
+  "name": "Dow's Vintage Port 2016",
+  "producer": "Dow's",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2016,
+  "rating": 94,
+  "priceRange": {
+    "low": 70,
+    "high": 100
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-vintage-2016.png",
+  "tastingNotes": {
+    "appearance": "Impenetrable purple-black, almost opaque to the rim",
+    "nose": "Wild blackberry, crushed slate, dark plum, dried lavender, cigar smoke, graphite",
+    "palate": "Tightly wound — blackcurrant, black cherry, dark minerality, cedar, assertive tannins with peppery grip",
+    "finish": "Very long with Dow's trademark dry, peppery character, building through dark fruit and mineral"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "slate",
+    "dark plum",
+    "cedar",
+    "black pepper"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared for decades",
+    "Aged cheese when mature",
+    "Dark chocolate"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Dow's 2016 Vintage Port is a powerful, austere wine that represents the house's dry, structured style at its most uncompromising. This is not a port that sets out to charm in its youth. Instead, it is a wine of tremendous concentration and intensity that demands patient cellaring to reveal its considerable potential.\n\nThe nose is intense and brooding. Wild blackberry and crushed slate are joined by dark plum, dried lavender, cigar smoke, and graphite. There is a mineral severity here that is immediately identifiable as Dow's. On the palate, the wine is tightly wound and powerfully structured. Blackcurrant and black cherry are set against dark minerality and cedar, with assertive tannins carrying the house's distinctive peppery grip. This is a wine of considerable power, but it wears its strength with poise.\n\nThe finish is very long and characteristically dry, building through dark fruit and mineral rather than sweetness. The peppery character that defines Dow's style is pronounced here, adding a spicy warmth to the conclusion that lingers memorably.\n\nDow's 2016 is a wine for serious cellars and patient collectors. It will need 20-25 years before it begins to soften enough to show its full range of flavors, but the reward for patience will be substantial. The combination of power, dryness, and mineral intensity places this among the finest Dow's vintages, worthy of comparison with the house's legendary 2011 and 2007.",
+  "whyWeLoveIt": "Dow's austere, mineral-driven style produces a vintage port of brooding intensity that will reward decades of patience.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style, the driest of any major port house. Part of the Symington Family Estates, Dow's vintage ports are sourced primarily from Quinta do Bomfim and Quinta da Senhora da Ribeira, two of the finest vineyard properties in the Douro Superior.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-vintage-port-2016/123017",
+      "price": 74.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-vintage-port-2016",
+      "price": 72
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWSV16",
+      "price": 82.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Why is Dow's Vintage Port considered so dry?",
+      "answer": "Dow's house style emphasizes a drier, more peppery character than other port houses. Their vintage ports have lower residual sugar compared to Graham's or Fonseca, and the tannins carry a distinctive dry, spicy grip. This makes them age exceptionally well but less approachable in youth."
+    },
+    {
+      "question": "How long should I cellar Dow's 2016?",
+      "answer": "Dow's vintage ports are built for very long aging. The 2016 will likely need 20-25 years to begin opening up, with an optimal window of roughly 2040-2070. The wine's powerful structure and dryness suggest it could age gracefully for 50+ years in ideal conditions."
+    },
+    {
+      "question": "Is Dow's 2016 better than Graham's 2016?",
+      "answer": "They are different styles rather than objectively better or worse. Dow's is drier, more structured, and more mineral-driven, while Graham's is richer, lusher, and more immediately seductive. Your preference will depend on whether you favor austerity or opulence in your vintage port."
+    }
+  ],
+  "relatedWines": [
+    "grahams-vintage-2016",
+    "warres-vintage-2016",
+    "taylors-vintage-2017",
+    "dows-30-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's 2016 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's 2016 Vintage Port. 94/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

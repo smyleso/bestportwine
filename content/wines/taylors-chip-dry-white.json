@@ -1,0 +1,80 @@
+{
+  "slug": "taylors-chip-dry-white",
+  "name": "Taylor's Chip Dry White Port",
+  "producer": "Taylor's",
+  "category": "white-port",
+  "subcategory": "dry",
+  "year": null,
+  "rating": 87,
+  "priceRange": {
+    "low": 12,
+    "high": 17
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-chip-dry-white.png",
+  "tastingNotes": {
+    "appearance": "Pale gold with a slight green hue",
+    "nose": "Citrus peel, dried herbs, white almond, subtle floral note, hint of honey",
+    "palate": "Dry and structured — grapefruit, green almond, chamomile, clean acidity, slight bitter finish",
+    "finish": "Medium-dry with a distinctive bitter almond note and crisp, cleansing close"
+  },
+  "flavorProfile": [
+    "citrus peel",
+    "green almond",
+    "grapefruit",
+    "chamomile",
+    "herbs"
+  ],
+  "body": "medium",
+  "sweetness": "dry",
+  "foodPairings": [
+    "Marinated olives",
+    "Smoked salmon",
+    "Light salads",
+    "Tonic water with citrus"
+  ],
+  "servingTemp": "8-10°C",
+  "review": "Taylor's Chip Dry White Port is a crisp, herbal take on the dry white port style that carries the house's trademark structure and dry character into uncharted territory. The name 'Chip Dry' is a deliberate statement of intent, and the wine delivers on that promise with a white port that is genuinely, uncompromisingly dry.\n\nThe nose is restrained and elegant, with citrus peel and dried herbs leading white almond, a subtle floral note, and a hint of honey that adds just enough warmth. On the palate, the wine is dry and structured, with grapefruit and green almond providing the backbone, chamomile adding an herbal dimension, and clean acidity maintaining freshness. The slight bitter finish is a hallmark of the Taylor's style.\n\nThe finish is medium-dry with a distinctive bitter almond note and a crisp, cleansing close. It is the kind of finish that works brilliantly before a meal, preparing the palate for what follows.\n\nTaylor's Chip Dry is the white port for those who want maximum dryness with a savoury edge. It works beautifully in a Port and Tonic, where its herbal, slightly bitter character creates a more complex drink than sweeter alternatives. For aperitif service, it is an excellent choice that brings Taylor's house personality to a refreshing format.",
+  "whyWeLoveIt": "Taylor's trademark dry structure applied to white port, creating a crisp, herbal aperitif with genuine character.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. Their Chip Dry White was one of the first dry white ports to gain international recognition, helping to establish the category as a serious aperitif option.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-chip-dry-white/123048",
+      "price": 13.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-chip-dry-white",
+      "price": 12.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYLCDW",
+      "price": 15.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What does 'Chip Dry' mean?",
+      "answer": "Chip Dry is Taylor's branding for their extra-dry white port. It signals that this wine is drier than standard white port, with minimal residual sweetness."
+    },
+    {
+      "question": "How does Taylor's Chip Dry compare to Churchill's Dry White?",
+      "answer": "Both are excellent dry white ports. Taylor's tends to be slightly more herbal and structured with a more prominent bitter almond finish, while Churchill's is fruitier with more citrus and peach character. Both make excellent Port and Tonics."
+    },
+    {
+      "question": "Can I use Taylor's Chip Dry in cocktails?",
+      "answer": "Yes, it makes an excellent cocktail ingredient. Beyond the classic Port and Tonic, try it as a substitute for dry vermouth in a martini or as a base for a white port spritz with sparkling water and citrus."
+    }
+  ],
+  "relatedWines": [
+    "churchill-dry-white-port",
+    "niepoort-dry-white-port",
+    "ramos-pinto-white-port",
+    "taylors-first-estate-reserve"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's Chip Dry White Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's Chip Dry White Port. 87/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

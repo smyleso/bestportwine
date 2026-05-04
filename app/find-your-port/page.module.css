@@ -1,0 +1,128 @@
+.page {
+  min-height: 80vh;
+  background: var(--cream-light);
+  padding: var(--space-4xl) 0;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.results {
+  text-align: center;
+}
+
+.resultsTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: var(--space-md);
+}
+
+.resultsSubtitle {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--text-muted);
+  margin-bottom: var(--space-3xl);
+}
+
+.recommendations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+  text-align: left;
+}
+
+.recCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.recBadge {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--wine-stain);
+  background: rgba(114, 47, 55, 0.06);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  align-self: flex-start;
+}
+
+.recCategory {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.recReason {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.recWines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.recWineLink {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--wine-stain);
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: color var(--transition-fast);
+}
+
+.recWineLink:hover {
+  color: var(--burgundy);
+}
+
+.recViewAll {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--charcoal);
+  text-decoration: none;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-light);
+  transition: color var(--transition-fast);
+}
+
+.recViewAll:hover {
+  color: var(--wine-stain);
+}
+
+.restartButton {
+  margin-top: var(--space-2xl);
+  padding: 14px 36px;
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.12);
+  color: var(--gray-600);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.restartButton:hover {
+  border-color: var(--wine-stain);
+  color: var(--wine-stain);
+}

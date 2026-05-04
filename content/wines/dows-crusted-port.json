@@ -1,0 +1,80 @@
+{
+  "slug": "dows-crusted-port",
+  "name": "Dow's Crusted Port",
+  "producer": "Dow's",
+  "category": "crusted-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 16,
+    "high": 22
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-crusted-port.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-garnet, slightly hazy with fine sediment",
+    "nose": "Dark cherry, blackberry, dried herbs, black pepper, subtle smoke, hint of dark chocolate",
+    "palate": "Firm and structured — black fruit, plum, dark spice, assertive tannins, dry mineral character, tobacco leaf",
+    "finish": "Long with Dow's trademark peppery dryness, building through dark fruit and mineral"
+  },
+  "flavorProfile": [
+    "dark cherry",
+    "blackberry",
+    "black pepper",
+    "dark spice",
+    "tobacco"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Aged hard cheeses",
+    "Grilled lamb",
+    "Dark chocolate with chili",
+    "Game dishes"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Dow's Crusted Port brings the house's famously dry, peppery style to the crusted port format with uncompromising results. This is the most austere and structured crusted port on the market, a wine that makes no concessions to easy drinking and instead demands patience and proper decanting to show its considerable quality.\n\nThe nose is dark and complex, with dark cherry and blackberry joined by dried herbs, black pepper, subtle smoke, and a hint of dark chocolate. The savory, almost wild quality to the aromatics is distinctively Dow's. On the palate, the wine is firm and structured, with black fruit and plum providing the foundation, dark spice adding complexity, and assertive tannins carrying a dry mineral character. There is a tobacco leaf note that speaks to the wine's intensity.\n\nThe finish is long with Dow's trademark peppery dryness, building through dark fruit and mineral. It is a finish that demands food, preferably something hearty and savory.\n\nDow's Crusted Port is the crusted port for serious port drinkers who appreciate the drier side of the spectrum. Its firm structure suggests it will benefit significantly from additional bottle aging, and its assertive character makes it an exceptional partner for rich, savory dishes. This is not a wine for the casual drinker, but for those who appreciate Dow's uncompromising style, it is a revelation at this price.",
+  "whyWeLoveIt": "Dow's uncompromising dry austerity in a crusted port format, delivering serious structure and complexity at a modest price.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style. Part of the Symington Family Estates, Dow's applies its characteristically austere house style to their crusted port, producing one of the most structured and age-worthy wines in the category.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-crusted-port/123058",
+      "price": 18.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-crusted-port",
+      "price": 17
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWSCRP",
+      "price": 20.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Dow's Crusted Port the driest crusted port?",
+      "answer": "Yes, consistent with the Dow's house style. Their crusted port is noticeably drier and more structured than equivalents from Graham's or Fonseca, with more assertive tannins and a peppery finish. It is the crusted port for those who prefer their port with grip and structure."
+    },
+    {
+      "question": "How long should I age Dow's Crusted Port?",
+      "answer": "Dow's crusted port has enough structure to benefit from 3-7 years of additional bottle aging after purchase. The tannins will soften and the complexity will increase. However, it is also enjoyable on release after proper decanting."
+    },
+    {
+      "question": "Must I decant Dow's Crusted Port?",
+      "answer": "Yes, always. Like all crusted ports, this wine is unfiltered and throws a sediment. Stand the bottle upright for at least 24 hours before serving, then decant slowly and carefully into a clean decanter. Stop pouring when sediment appears near the bottle neck."
+    }
+  ],
+  "relatedWines": [
+    "grahams-crusted-port",
+    "fonseca-crusted-port",
+    "dows-lbv",
+    "dows-vintage-2016"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's Crusted Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's Crusted Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

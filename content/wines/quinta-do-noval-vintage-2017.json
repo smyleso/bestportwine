@@ -1,0 +1,79 @@
+{
+  "slug": "quinta-do-noval-vintage-2017",
+  "name": "Quinta do Noval Vintage Port 2017",
+  "producer": "Quinta do Noval",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2017,
+  "rating": 95,
+  "priceRange": {
+    "low": 90,
+    "high": 140
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/quinta-do-noval-vintage-2017.png",
+  "tastingNotes": {
+    "appearance": "Deep, concentrated purple-black with a youthful violet rim",
+    "nose": "Intense cassis, black cherry, wild thyme, dark floral notes, wet stone, cedar",
+    "palate": "Refined power — blackberry, dark plum, graphite, black tea, firm but polished tannins, mineral backbone",
+    "finish": "Long and precise, with a mineral purity and restrained elegance"
+  },
+  "flavorProfile": [
+    "cassis",
+    "black cherry",
+    "graphite",
+    "wild thyme",
+    "dark plum"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared for extended aging",
+    "Dark chocolate when young",
+    "Aged cheeses when mature"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Quinta do Noval's 2017 Vintage Port is a wine of refined power and mineral purity that reflects the unique terroir of this legendary single-estate property. Unlike most vintage ports, which are blended from multiple quintas, Noval's wines come entirely from their own vineyards on the steep, south-facing slopes above the Pinhao River. The result is a wine with a sense of place that few ports can match.\n\nThe nose is intense and complex. Cassis and black cherry are joined by wild thyme, dark floral notes, wet stone, and cedar. There is a purity to the aromatics that is characteristic of Noval, a transparency that allows you to taste the vineyard rather than just the winemaking. On the palate, the wine delivers refined power. Blackberry and dark plum are threaded through graphite and black tea, with firm but polished tannins and a mineral backbone that gives the wine its distinctive identity. The structure is imposing but never brutal.\n\nThe finish is long and precise, with a mineral purity and restrained elegance that distinguishes Noval from the more overtly fruity or rich styles of other houses. There is an intellectual quality here, a sense of contemplation that rewards careful attention.\n\nQuinta do Noval 2017 is a vintage port for those who prize terroir expression and mineral precision over sheer fruit intensity. It occupies a unique position in the port world, closer in spirit to great Burgundy than to the blockbuster style of many Douro producers. The wine's elegance and purity make it a compelling alternative to the more powerful expressions of the 2017 vintage.",
+  "whyWeLoveIt": "A single-estate vintage port of mineral purity and restrained elegance, expressing terroir in a way few ports achieve.",
+  "producerInfo": "Quinta do Noval is one of the most prestigious and distinctive port estates, situated on prime south-facing slopes above the town of Pinhao. Owned by the AXA Millesimes luxury wine group since 1993, Noval is renowned for its single-quinta approach and is home to the legendary Nacional vineyard of ungrafted, pre-phylloxera vines. The estate's vintage ports are known for their elegance and terroir expression.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/quinta-do-noval-vintage-2017/123020",
+      "price": 99.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/quinta-do-noval-vintage-2017",
+      "price": 95
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NOVALV17",
+      "price": 119.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What makes Quinta do Noval different from other port houses?",
+      "answer": "Noval is a single-estate producer, meaning all their wines come from their own vineyards rather than being blended from multiple properties. This gives their ports a distinctive terroir-driven character. They also own the famous Nacional vineyard of ungrafted, pre-phylloxera vines, which produces one of the rarest and most expensive wines in the world."
+    },
+    {
+      "question": "What is the difference between Noval Vintage and Noval Nacional?",
+      "answer": "Noval's standard vintage port (this wine) comes from their main estate vineyards on grafted rootstock. Nacional comes from a tiny plot of ungrafted, pre-phylloxera vines and is one of the rarest wines in the world, with only a few hundred cases produced. Nacional typically scores higher and costs 10-20 times more."
+    },
+    {
+      "question": "When should I drink Quinta do Noval 2017?",
+      "answer": "Noval's elegant style can sometimes show well relatively early for vintage port, but this 2017 has substantial structure. Allow at least 15-20 years of cellaring. The optimal drinking window is likely 2038-2060, though the wine should age gracefully for decades beyond."
+    }
+  ],
+  "relatedWines": [
+    "taylors-vintage-2017",
+    "fonseca-vintage-2017",
+    "niepoort-vintage-2017",
+    "quinta-do-noval-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Quinta do Noval 2017 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Quinta do Noval 2017 Vintage Port. 95/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

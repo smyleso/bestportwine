@@ -1,0 +1,80 @@
+{
+  "slug": "sandeman-20-year-tawny",
+  "name": "Sandeman 20 Year Old Tawny Port",
+  "producer": "Sandeman",
+  "category": "tawny-port",
+  "subcategory": "20-year",
+  "year": null,
+  "rating": 91,
+  "priceRange": {
+    "low": 30,
+    "high": 40
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/sandeman-20-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Rich amber with copper reflections and a fine golden rim",
+    "nose": "Toasted walnut, caramel, dried peach, cinnamon stick, gentle sandalwood",
+    "palate": "Smooth butterscotch, hazelnut cream, candied citrus, nutmeg, honeyed oak",
+    "finish": "Medium-long with warm spice and a balanced, gently drying close"
+  },
+  "flavorProfile": [
+    "walnut",
+    "caramel",
+    "dried peach",
+    "butterscotch",
+    "nutmeg"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Treacle tart",
+    "Aged Manchego",
+    "Tiramisu",
+    "Almond cake"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Sandeman's 20 Year Old Tawny Port is a polished, well-crafted wine from one of port's most recognizable names. The iconic Don silhouette on the label has been a symbol of quality since 1790, and this 20-year expression upholds the house's reputation with a generous, well-balanced tawny that delivers reliable pleasure.\n\nThe nose is warm and inviting, with toasted walnut and caramel forming the backbone, supported by dried peach, cinnamon stick, and a gentle sandalwood note that adds sophistication. On the palate, smooth butterscotch and hazelnut cream are joined by candied citrus and nutmeg, with honeyed oak providing a subtle structural element. The wine is generous without being excessive, sweet without being cloying.\n\nThe finish is medium-long with warm spice and a balanced, gently drying close that invites the next sip. This is a port that flows easily, making it an excellent companion for desserts and conversation alike.\n\nSandeman's 20 Year Tawny occupies a comfortable middle ground in the category. It lacks the dramatic personality of houses like Taylor's or Dow's, but compensates with consistency and broad appeal. It is the kind of wine that rarely disappoints, always delivers, and represents solid value at its price point. For those seeking a dependable 20-year tawny without having to navigate the stylistic differences between the major houses, Sandeman is a safe and satisfying choice.",
+  "whyWeLoveIt": "Sandeman's polished consistency delivers a reliably excellent 20-year tawny that never disappoints.",
+  "producerInfo": "Founded in 1790 by George Sandeman, the house is one of the most iconic names in port and sherry. The mysterious Don figure in cape and hat has been the brand's symbol since 1928. Now owned by Sogrape Vinhos, Sandeman benefits from significant investment while maintaining its traditional approach to winemaking. The house owns Quinta do Seixo in the Cima Corgo.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/sandeman-20-year-tawny-port/123013",
+      "price": 32.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/sandeman-20-year-tawny-port",
+      "price": 30.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00SAND20T",
+      "price": 35.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Sandeman a good port house?",
+      "answer": "Yes, Sandeman is one of the founding names of the port trade, established in 1790. While perhaps better known for its iconic branding than for critical acclaim, the quality of their aged tawnies is consistently high, and the 20 Year represents excellent value in its category."
+    },
+    {
+      "question": "How does Sandeman 20 Year compare to Graham's or Taylor's?",
+      "answer": "Sandeman occupies a middle ground — less rich than Graham's, less dry than Taylor's, and less austere than Dow's. It is a balanced, crowd-pleasing style that works well for mixed company where different taste preferences need to be satisfied."
+    },
+    {
+      "question": "What is the Don on the Sandeman label?",
+      "answer": "The Don is a figure wearing a Portuguese student's cape and a Spanish caballero's hat, created by artist George Massiot Brown in 1928. It represents Sandeman's dual heritage in both port and sherry production, and has become one of the most recognized logos in the wine world."
+    }
+  ],
+  "relatedWines": [
+    "cockburns-20-year-tawny",
+    "grahams-20-year-tawny",
+    "dows-20-year-tawny",
+    "sandeman-ruby-port"
+  ],
+  "awards": [],
+  "metaTitle": "Sandeman 20 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Sandeman 20 Year Old Tawny Port. 91/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

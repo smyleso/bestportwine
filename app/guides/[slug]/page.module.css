@@ -1,0 +1,136 @@
+.page {
+  min-height: 100vh;
+}
+
+.header {
+  padding: var(--space-3xl) 0;
+  background: linear-gradient(135deg, #1C1C2E, #2A2240 50%, #1A1A2A);
+}
+
+.headerInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-light);
+  margin-bottom: var(--space-md);
+  display: block;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: var(--space-md);
+  max-width: 800px;
+}
+
+.excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--gray-300);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.body {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-xl);
+}
+
+.content {
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: var(--text-base);
+}
+
+.content h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-top: var(--space-3xl);
+  margin-bottom: var(--space-lg);
+}
+
+.content h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-top: var(--space-2xl);
+  margin-bottom: var(--space-md);
+}
+
+.content p {
+  margin-bottom: var(--space-lg);
+  color: var(--text-secondary);
+}
+
+.content ul,
+.content ol {
+  margin-bottom: var(--space-lg);
+  padding-left: var(--space-xl);
+}
+
+.content ul {
+  list-style: disc;
+}
+
+.content ol {
+  list-style: decimal;
+}
+
+.content li {
+  margin-bottom: var(--space-sm);
+  color: var(--text-secondary);
+}
+
+.content strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+
+.content a {
+  color: var(--wine-stain);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.content a:hover {
+  color: var(--burgundy);
+}
+
+.relatedWines {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-3xl);
+  border-top: 1px solid var(--border-light);
+}
+
+.relatedTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  margin-bottom: var(--space-xl);
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .relatedGrid {
+    grid-template-columns: 1fr;
+  }
+}

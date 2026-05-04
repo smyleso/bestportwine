@@ -1,0 +1,80 @@
+{
+  "slug": "kopke-white-port",
+  "name": "Kopke White Port",
+  "producer": "Kopke",
+  "category": "white-port",
+  "subcategory": "medium-dry",
+  "year": null,
+  "rating": 86,
+  "priceRange": {
+    "low": 10,
+    "high": 14
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/kopke-white-port.png",
+  "tastingNotes": {
+    "appearance": "Light straw-gold with a clean, bright appearance",
+    "nose": "Dried apricot, honey, light almond, white flowers, subtle citrus",
+    "palate": "Off-dry and smooth — honeyed almond, white peach, gentle spice, soft acidity, clean fruit",
+    "finish": "Medium with a honeyed almond character and gentle warmth"
+  },
+  "flavorProfile": [
+    "honey",
+    "almond",
+    "apricot",
+    "white peach",
+    "citrus"
+  ],
+  "body": "medium",
+  "sweetness": "off-dry",
+  "foodPairings": [
+    "Almond pastries",
+    "Fruit salad",
+    "Light cheese board",
+    "Tonic water with orange"
+  ],
+  "servingTemp": "8-10°C",
+  "review": "Kopke White Port is a pleasant, well-made off-dry white from the oldest port house in existence. While Kopke is better known for their superlative colheitas, their white port is a competent, accessible wine that represents solid value at its price point.\n\nThe nose offers dried apricot, honey, and light almond alongside white flowers and subtle citrus. It is gentle and inviting without being particularly complex. On the palate, the wine is off-dry and smooth, with honeyed almond and white peach providing the flavor core, gentle spice adding a touch of warmth, and soft acidity maintaining balance.\n\nThe finish is medium with a honeyed almond character and gentle warmth. It is easy-drinking and uncomplicated.\n\nKopke White Port is the white port to choose when you want something pleasant and affordable. It lacks the distinctive character of Churchill's or Niepoort's dry whites, but its smooth, honeyed profile makes it an easy crowd-pleaser. It works well in Port and Tonic cocktails and as a simple chilled aperitif.",
+  "whyWeLoveIt": "From the oldest port house in existence, a smooth and honeyed white port that represents excellent everyday value.",
+  "producerInfo": "Kopke is the oldest port house, founded in 1638. While best known for their colheita ports, Kopke produces a full range including this accessible white port. The house is now part of the Sogevinus group.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/kopke-white-port/123051",
+      "price": 11.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/kopke-white-port",
+      "price": 10.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00KOPKWPT",
+      "price": 12.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Kopke White Port dry or sweet?",
+      "answer": "It is off-dry with a noticeable honeyed sweetness. It is not as dry as Churchill's or Taylor's Chip Dry, but it is not overtly sweet either. It sits in the middle ground that appeals to a wide range of palates."
+    },
+    {
+      "question": "Can Kopke White Port be served on its own?",
+      "answer": "Yes, served well-chilled it makes a pleasant aperitif. Its off-dry character makes it approachable for those who find bone-dry white ports too austere."
+    },
+    {
+      "question": "Does Kopke make a dry white port?",
+      "answer": "Kopke's standard white port is off-dry. For a drier option from another house, consider Churchill's Dry White or Taylor's Chip Dry, both of which offer a bone-dry profile."
+    }
+  ],
+  "relatedWines": [
+    "ramos-pinto-white-port",
+    "churchill-dry-white-port",
+    "kopke-colheita-1998",
+    "taylors-chip-dry-white"
+  ],
+  "awards": [],
+  "metaTitle": "Kopke White Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Kopke White Port. 86/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

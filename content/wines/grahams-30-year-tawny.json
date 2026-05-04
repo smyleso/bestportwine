@@ -1,0 +1,80 @@
+{
+  "slug": "grahams-30-year-tawny",
+  "name": "Graham's 30 Year Old Tawny Port",
+  "producer": "Graham's",
+  "category": "tawny-port",
+  "subcategory": "30-year",
+  "year": null,
+  "rating": 95,
+  "priceRange": {
+    "low": 80,
+    "high": 110
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-30-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Deep mahogany amber with olive-green rim, showing its considerable age",
+    "nose": "Roasted coffee, dark toffee, dried fig, sandalwood, old leather, hints of marmalade",
+    "palate": "Concentrated walnut, praline, bitter orange, dark chocolate, exotic spice, tobacco leaf",
+    "finish": "Extraordinarily long and layered, with waves of coffee, spice, and dried fruit"
+  },
+  "flavorProfile": [
+    "coffee",
+    "dark toffee",
+    "dried fig",
+    "walnut",
+    "dark chocolate"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Roquefort cheese",
+    "Dark chocolate truffles",
+    "Tarte Tatin",
+    "Foie gras"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Graham's 30 Year Old Tawny Port enters territory where aged tawny becomes something closer to meditation than mere drinking. Three decades of careful maturation in seasoned oak casks have transformed the bright fruit of youth into a deeply complex, almost otherworldly expression of time and patience. This is a wine that rewards stillness.\n\nThe nose is remarkably layered. Roasted coffee and dark toffee lead, followed by dried fig and a hauntingly beautiful sandalwood note. Old leather and marmalade lurk in the background, revealing themselves gradually as the wine opens in the glass. On the palate, the concentration is extraordinary. Walnut and praline are joined by bitter orange, dark chocolate, and a thread of exotic spice that recalls cardamom and clove. There is a tobacco leaf quality that speaks to the wine's age without ever tasting tired or faded.\n\nThe finish is where this wine justifies its price. It is extraordinarily long, unfolding in waves of coffee, spice, and dried fruit that seem to evolve for minutes after the last sip. The tannins have been entirely absorbed by the aging process, leaving nothing but silk and warmth.\n\nGraham's 30 Year Old is a wine for special occasions and quiet evenings. It bridges the gap between the accessible complexity of the 20 Year and the rarefied grandeur of the 40 Year, and in many ways represents the most balanced expression in the entire range. For those who find the 40 Year prohibitively expensive, this is a magnificent alternative that sacrifices very little.",
+  "whyWeLoveIt": "Three decades of cask aging distilled into a glass of extraordinary depth, where every sip reveals something new.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's owns several premium quintas including Quinta dos Malvedos and Quinta do Tua. The house is now part of the Symington Family Estates, which has been involved in port production for over 14 generations.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-30-year-tawny-port/123003",
+      "price": 89.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-30-year-tawny-port",
+      "price": 85
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAH30T",
+      "price": 95.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Graham's 30 Year Tawny worth the price over the 20 Year?",
+      "answer": "If you appreciate the additional complexity that comes with extended aging, absolutely. The 30 Year offers a noticeably deeper, more layered experience with coffee, chocolate, and spice notes that the 20 Year only hints at. The finish alone is substantially longer and more rewarding."
+    },
+    {
+      "question": "How should I serve Graham's 30 Year Tawny?",
+      "answer": "Serve at cellar temperature, around 14-16°C. Avoid over-chilling, as the cold will mute the complex aromatics. A tulip-shaped glass concentrates the bouquet beautifully. No decanting is needed."
+    },
+    {
+      "question": "Does the 30 in '30 Year' mean the wine is exactly 30 years old?",
+      "answer": "Not exactly. The age statement indicates the average age of the blend. Graham's master blender selects wines from a range of ages, with the average weighted age being approximately 30 years. Some components may be older, some younger."
+    }
+  ],
+  "relatedWines": [
+    "grahams-40-year-tawny",
+    "grahams-20-year-tawny",
+    "taylors-30-year-tawny",
+    "dows-30-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's 30 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's 30 Year Old Tawny Port. 95/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

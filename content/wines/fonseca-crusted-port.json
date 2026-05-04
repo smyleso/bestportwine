@@ -1,0 +1,80 @@
+{
+  "slug": "fonseca-crusted-port",
+  "name": "Fonseca Crusted Port",
+  "producer": "Fonseca",
+  "category": "crusted-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 89,
+  "priceRange": {
+    "low": 18,
+    "high": 25
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/fonseca-crusted-port.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby with a narrow purple rim, slightly hazy",
+    "nose": "Ripe black plum, wild berry, exotic spice, dark rose, cocoa powder",
+    "palate": "Lush and generous — blackberry, fig, milk chocolate, warm cinnamon, round but assertive tannins",
+    "finish": "Medium-long with rich, enveloping dark fruit, spice, and a warm, generous close"
+  },
+  "flavorProfile": [
+    "black plum",
+    "wild berry",
+    "fig",
+    "milk chocolate",
+    "exotic spice"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Chocolate brownies",
+    "Roquefort cheese",
+    "Rich stews",
+    "Fig and walnut cake"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Fonseca's Crusted Port brings the house's famously lush, exotic style to the crusted port format, producing a wine of rich generosity and seductive charm. Like all crusted ports, this is bottled unfiltered and throws a sediment over time, requiring decanting before service. The extra effort is well rewarded.\n\nThe nose is unmistakably Fonseca, with ripe black plum and wild berry joined by exotic spice, dark rose, and cocoa powder. The exotic, almost perfumed quality that defines the house is present even here. On the palate, the wine is lush and generous, with blackberry, fig, and milk chocolate providing a rich, satisfying core. Warm cinnamon adds spice, and the tannins are round but assertive enough to provide structure.\n\nThe finish is medium-long with rich, enveloping dark fruit, spice, and a warm, generous close. It is Fonseca's signature bear-hug of flavor.\n\nFonseca's Crusted Port is an excellent choice for those who want the richness and generosity of Fonseca's style without the price of their vintage port. It delivers more concentration and depth than a filtered LBV, and its unfiltered character gives it an authenticity that many will appreciate. For dinner parties and casual entertaining, this is a wine that will impress without breaking the bank.",
+  "whyWeLoveIt": "Fonseca's exotic generosity in an unfiltered, bottle-aged format that delivers serious quality at a modest price.",
+  "producerInfo": "Fonseca is one of the most revered port houses, known for producing some of the richest and most opulent wines in the Douro. Part of the Fladgate Partnership alongside Taylor's and Croft, Fonseca applies its generous, exotic house style to their crusted port with characteristically indulgent results.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/fonseca-crusted-port/123057",
+      "price": 19.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/fonseca-crusted-port",
+      "price": 18.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00FONCRPT",
+      "price": 22.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What makes Fonseca's Crusted Port different from their LBV?",
+      "answer": "The crusted port is unfiltered and bottled to age further in bottle, developing a sediment. The LBV is typically filtered for immediate drinking convenience. The crusted port tends to be more concentrated and structured, with more aging potential, but requires decanting."
+    },
+    {
+      "question": "How long can I keep Fonseca Crusted Port?",
+      "answer": "Crusted port can benefit from additional bottle aging. Well-stored bottles can improve for 5-10 years after release, developing more complexity and softening the tannins. However, it is also enjoyable on release after proper decanting."
+    },
+    {
+      "question": "Why is there sediment in my crusted port?",
+      "answer": "The sediment, or crust, is a natural part of this style of port. Because crusted port is bottled unfiltered, particles naturally settle over time. This is a sign of quality, not a defect. Simply decant the wine before serving to separate the clear wine from the sediment."
+    }
+  ],
+  "relatedWines": [
+    "grahams-crusted-port",
+    "dows-crusted-port",
+    "fonseca-lbv",
+    "fonseca-bin-27-reserve"
+  ],
+  "awards": [],
+  "metaTitle": "Fonseca Crusted Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Fonseca Crusted Port. 89/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

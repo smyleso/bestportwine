@@ -1,0 +1,79 @@
+{
+  "slug": "niepoort-ruby-port",
+  "name": "Niepoort Ruby Port",
+  "producer": "Niepoort",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 87,
+  "priceRange": {
+    "low": 12,
+    "high": 16
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/niepoort-ruby-port.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-purple with excellent intensity and youthful vibrancy",
+    "nose": "Dark cherry, blackberry, violet, dark chocolate, wild herbs, and a touch of wet stone",
+    "palate": "Vibrant and layered — black fruit, sour cherry, dark chocolate, herbal complexity with fine-grained tannins",
+    "finish": "Medium-long, elegant with lingering dark fruit, mineral notes, and a touch of spice"
+  },
+  "flavorProfile": [
+    "dark cherry",
+    "blackberry",
+    "violet",
+    "dark chocolate",
+    "wild herbs"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Aged Gouda",
+    "Dark chocolate with almonds",
+    "Grilled figs with honey",
+    "Duck confit"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Niepoort Ruby Port is a wine that consistently punches above its weight class. While technically a fine ruby, it displays a level of complexity and character that approaches reserve ruby territory. This reflects Niepoort's artisanal philosophy — a house that applies the same care and attention to their entry-level wines as to their prestigious garrafeiras and colheitas.\n\nThe nose is immediately more interesting than most fine rubies. Dark cherry and blackberry are joined by violet, dark chocolate, and wild herbs, with a touch of wet stone minerality that is distinctly Niepoort. On the palate, the wine is vibrant and surprisingly layered, with black fruit, sour cherry, and dark chocolate forming the core, while herbal complexity adds dimension. The tannins are fine-grained rather than soft, giving the wine a sense of structure that many fine rubies lack.\n\nThe finish is medium-long and elegant, with lingering dark fruit, mineral notes, and a touch of spice. It is more contemplative than most wines at this price, rewarding slow sipping rather than casual gulping.\n\nNiepoort Ruby Port is the thinking drinker's fine ruby. It will appeal most to those who value complexity and character over crowd-pleasing sweetness. It also provides an excellent introduction to the Niepoort house style for drinkers who want to explore before committing to the house's more expensive offerings.",
+  "whyWeLoveIt": "The most characterful fine ruby on the market — Niepoort's artisanal touch elevates a humble category into something genuinely compelling.",
+  "producerInfo": "Niepoort is a family-owned port house founded in 1842, now run by fifth-generation Dirk Niepoort. The house has earned a reputation as one of the most innovative and quality-driven producers in the Douro, known for an artisanal approach that emphasizes terroir, old vines, and minimal intervention. Niepoort's garrafeiras and colheitas are among the most sought-after ports in the world.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/niepoort-ruby-port/123037",
+      "price": 13.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/niepoort-ruby-port",
+      "price": 12.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NIEPRBY",
+      "price": 15.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Niepoort a well-known port house?",
+      "answer": "Niepoort is extremely well-regarded among port enthusiasts and wine critics, though it is less widely known than the large commercial houses like Graham's or Taylor's. The house has a cult following for its artisanal approach and produces some of the most critically acclaimed ports and Douro table wines available."
+    },
+    {
+      "question": "How does Niepoort Ruby compare to their more expensive ports?",
+      "answer": "Niepoort Ruby offers a glimpse of the house style — complexity, minerality, and herbal character — at the most accessible price point. Their aged tawnies, colheitas, and garrafeiras take these qualities to much greater depth and intensity, but the ruby provides an honest introduction to what makes Niepoort distinctive."
+    },
+    {
+      "question": "Why is Niepoort Ruby more expensive than other fine rubies?",
+      "answer": "Niepoort's higher price reflects their artisanal production methods and smaller scale. The house uses more traditional winemaking techniques and selects higher-quality base wines for their entry-level bottlings than many larger producers. The result is a fine ruby with noticeably more complexity and character."
+    }
+  ],
+  "relatedWines": [
+    "warres-heritage-ruby",
+    "quinta-do-noval-fine-ruby",
+    "niepoort-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Niepoort Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Niepoort Ruby Port. 87/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

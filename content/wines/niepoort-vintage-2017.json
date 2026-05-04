@@ -1,0 +1,79 @@
+{
+  "slug": "niepoort-vintage-2017",
+  "name": "Niepoort Vintage Port 2017",
+  "producer": "Niepoort",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2017,
+  "rating": 94,
+  "priceRange": {
+    "low": 75,
+    "high": 110
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/niepoort-vintage-2017.png",
+  "tastingNotes": {
+    "appearance": "Deep, vibrant purple-black with extraordinary depth",
+    "nose": "Black cherry, wild herbs, crushed granite, violet, black cardamom, subtle smoke",
+    "palate": "Refined intensity — bramble fruit, pomegranate, black tea, fine mineral thread, supremely polished tannins",
+    "finish": "Long and ethereal, with mineral purity, floral lift, and haunting persistence"
+  },
+  "flavorProfile": [
+    "black cherry",
+    "wild herbs",
+    "granite",
+    "pomegranate",
+    "black tea"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared for long-term aging",
+    "On its own when mature",
+    "Dark chocolate"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Niepoort's 2017 Vintage Port is a wine that demonstrates why Dirk Niepoort is considered one of the most talented winemakers in the Douro. Where many vintage ports rely on sheer power and concentration, Niepoort's 2017 achieves its impact through refinement, precision, and an almost otherworldly elegance. This is vintage port reimagined through an artisan's lens.\n\nThe nose is captivating in its complexity. Black cherry and wild herbs are joined by crushed granite, violet, black cardamom, and subtle smoke. There is a transparency to the aromatics that allows each element to express itself distinctly, a quality that speaks to Niepoort's preference for old vine vineyards and minimal intervention. On the palate, the intensity is undeniable but refined. Bramble fruit and pomegranate are threaded through black tea and a fine mineral quality, with supremely polished tannins that provide structure without weight.\n\nThe finish is where this wine truly sets itself apart. It is long and ethereal, with a mineral purity and floral lift that are unusual in a category dominated by power and density. The persistence is haunting, the kind of finish that makes you sit in silence for a moment after the last sip.\n\nNiepoort 2017 is a vintage port for those who value artistry over muscle. It may not have the monumental structure of Taylor's or the voluptuous richness of Fonseca, but its elegance and purity are genuinely unique. In a lineup of 2017 vintage ports, this is the one that stands apart, the one that refuses to conform. It is brilliant.",
+  "whyWeLoveIt": "Niepoort's artisanal philosophy produces a 2017 vintage of ethereal elegance that redefines what vintage port can be.",
+  "producerInfo": "Niepoort is a small, family-owned port house founded in 1842 by Dutch merchant Eduard Kebe. Now led by the visionary Dirk Niepoort, the house has become one of the Douro's most innovative and respected producers. Niepoort's vintage ports are known for their finesse and terroir expression, drawing from old vine vineyards in the finest sub-regions of the Douro.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/niepoort-vintage-port-2017/123023",
+      "price": 79.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/niepoort-vintage-port-2017",
+      "price": 78
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NIEPV17",
+      "price": 89.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What makes Niepoort's vintage port different from the big houses?",
+      "answer": "Niepoort takes an artisanal, terroir-focused approach. Their vintage ports tend to emphasize elegance, minerality, and transparency over sheer power. Dirk Niepoort favors old vine vineyards and minimal intervention, producing wines that are more refined and individual than the typical house style of the major producers."
+    },
+    {
+      "question": "Is Niepoort 2017 hard to find?",
+      "answer": "Niepoort produces significantly smaller quantities than Taylor's, Graham's, or Fonseca, so their vintage ports can be harder to find. Specialty wine retailers and online merchants are the best sources. If you see it, do not hesitate — it may not be available long."
+    },
+    {
+      "question": "How does Niepoort 2017 age compared to other vintage ports?",
+      "answer": "Niepoort's more refined, elegant style can sometimes evolve differently from the blockbuster releases. Expect it to show well somewhat earlier (perhaps 15-20 years), though it has the structure and balance to age for 30-40 years or more. Its evolution will likely emphasize increasing complexity rather than softening of power."
+    }
+  ],
+  "relatedWines": [
+    "taylors-vintage-2017",
+    "quinta-do-noval-vintage-2017",
+    "niepoort-colheita-2005",
+    "niepoort-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Niepoort 2017 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Niepoort 2017 Vintage Port. 94/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

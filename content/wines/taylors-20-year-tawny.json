@@ -1,0 +1,80 @@
+{
+  "slug": "taylors-20-year-tawny",
+  "name": "Taylor's 20 Year Old Tawny Port",
+  "producer": "Taylor's",
+  "category": "tawny-port",
+  "subcategory": "20-year",
+  "year": null,
+  "rating": 93,
+  "priceRange": {
+    "low": 38,
+    "high": 52
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-20-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Rich amber with mahogany depth and a fine golden rim",
+    "nose": "Roasted coffee bean, toffee apple, dried fig, cedar, hint of tobacco",
+    "palate": "Concentrated walnut and praline, marmalade, toasted coconut, clove, elegant oak",
+    "finish": "Very long and refined, with a distinctive dry edge and lingering spice"
+  },
+  "flavorProfile": [
+    "coffee",
+    "dried fig",
+    "walnut",
+    "marmalade",
+    "clove"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Blue cheese",
+    "Walnut tart",
+    "Crème brûlée",
+    "Dried fruit and nut platter"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Taylor's 20 Year Old Tawny Port is the embodiment of the house's uncompromising approach to winemaking. Where many 20-year tawnies lean into sweetness and approachability, Taylor's maintains a firm, structured backbone that gives the wine a sense of purpose and direction. This is aged tawny with conviction.\n\nThe aromatics are immediately complex. Roasted coffee bean and toffee apple arrive first, followed by dried fig, cedar, and a wisp of tobacco that speaks to the wine's maturity. The palate delivers concentrated walnut and praline alongside marmalade and toasted coconut, with clove and elegant oak providing structural framework. What strikes you most is the precision; every element feels deliberately placed, nothing is excessive or out of balance.\n\nThe finish is distinctly Taylor's. While it carries the warmth and sweetness expected of a fine tawny, there is a dry edge to the conclusion that is the house's signature. This dryness adds a sense of completeness, of a wine that knows where it is going and arrives with confidence. The spice lingers beautifully, echoing the clove note from the palate.\n\nTaylor's 20 Year Old sits at a fascinating intersection of power and finesse. It is a port that will satisfy those who want depth and richness but also appeals to drinkers who appreciate restraint and structure. It stands alongside Graham's as one of the definitive 20-year tawnies, offering a contrasting but equally compelling interpretation of the style.",
+  "whyWeLoveIt": "Taylor's house signature — that distinctive dry elegance — elevates this 20-year tawny into a class of rare refinement.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. The house is known for its dry, structured style and owns the legendary Quinta de Vargellas and Quinta de Terra Feita. Taylor's is still family-owned and operated, maintaining the independence that has allowed it to set its own exacting standards.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-20-year-tawny-port/123006",
+      "price": 42.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-20-year-tawny-port",
+      "price": 39.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYL20T",
+      "price": 46.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Taylor's 20 Year Tawny drier than other 20-year tawnies?",
+      "answer": "Yes, Taylor's house style tends toward a drier, more structured expression compared to the richer, sweeter profile of houses like Graham's or Fonseca. The sweetness is still present but is balanced by firm acidity and a characteristically dry finish."
+    },
+    {
+      "question": "What food pairs best with Taylor's 20 Year Tawny?",
+      "answer": "The drier profile makes it exceptionally versatile. Blue cheese is a classic pairing, but it also works beautifully with walnut-based desserts, crème brûlée, and even savory courses like foie gras or aged hard cheeses."
+    },
+    {
+      "question": "How long will Taylor's 20 Year Tawny keep after opening?",
+      "answer": "Expect 4-6 weeks of excellent quality after opening, stored sealed in a cool place. The wine's extended oxidative aging means it handles air exposure well. Some enthusiasts report good quality even after 8 weeks."
+    }
+  ],
+  "relatedWines": [
+    "grahams-20-year-tawny",
+    "taylors-30-year-tawny",
+    "taylors-10-year-tawny",
+    "dows-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's 20 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's 20 Year Old Tawny Port. 93/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "fonseca-vintage-2017",
+  "name": "Fonseca Vintage Port 2017",
+  "producer": "Fonseca",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2017,
+  "rating": 96,
+  "priceRange": {
+    "low": 85,
+    "high": 130
+  },
+  "abv": 20.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/fonseca-vintage-2017.png",
+  "tastingNotes": {
+    "appearance": "Impenetrable purple-black with an electric violet rim",
+    "nose": "Explosive dark fruit — blackberry preserves, black plum, cassis, dark roses, exotic spice, incense",
+    "palate": "Massively rich and voluptuous — ripe blackberry, fig, dark chocolate, espresso, licorice, sumptuous tannins",
+    "finish": "Enormously long, warm and enveloping, with persistent dark fruit and chocolate"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "dark roses",
+    "dark chocolate",
+    "espresso",
+    "fig"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared for decades",
+    "Rich dark chocolate (if tasting young)",
+    "Aged hard cheeses when mature"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Fonseca 2017 Vintage Port is an extravagant, larger-than-life wine that embodies the house's famously voluptuous style at its most dramatic. If Taylor's represents the intellectual apex of the 2017 vintage, Fonseca represents its sensual peak. This is a port of staggering richness and intoxicating perfume that leaves an indelible impression.\n\nThe nose is explosive. Blackberry preserves, black plum, and cassis cascade from the glass, joined by dark roses, exotic spice, and a wisp of incense that adds an almost spiritual dimension. The fruit intensity is remarkable even by Fonseca's generous standards. On the palate, the wine is massively rich and voluptuous, with ripe blackberry, fig, dark chocolate, and espresso forming a core of extraordinary density. Licorice and sumptuous tannins provide structure, but the overwhelming impression is one of sheer, unapologetic pleasure.\n\nThe finish is enormously long, warm and enveloping, with persistent dark fruit and chocolate that seem to go on indefinitely. There is a generosity to this wine that is Fonseca's signature, a willingness to give everything without reservation.\n\nFonseca 2017 is one of the vintage ports of the year, rivaling Taylor's for top honors. While it lacks Taylor's mineral tension and structural severity, it compensates with an almost hedonistic richness that is impossible to resist. This is a wine that will develop beautifully over 30-50 years, though its opulent fruit and ripe tannins may make it approachable somewhat earlier than some competitors. A magnificent achievement.",
+  "whyWeLoveIt": "Fonseca's legendary voluptuousness reaches its zenith in this intoxicating, larger-than-life 2017 vintage.",
+  "producerInfo": "Fonseca is one of the most revered port houses, known for producing some of the richest and most opulent vintage ports. The house's signature style combines exotic fruit with sumptuous texture in a way that is unique in the Douro. Now part of Taylor's parent company, the Fladgate Partnership, Fonseca benefits from access to exceptional vineyard sources while maintaining its distinct winemaking identity.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/fonseca-vintage-port-2017/123019",
+      "price": 94.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/fonseca-vintage-port-2017",
+      "price": 89
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00FONV17P",
+      "price": 109.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does Fonseca compare to Taylor's for vintage port?",
+      "answer": "They are sister houses under the Fladgate Partnership but with very different styles. Taylor's is structured, mineral, and austere; Fonseca is rich, voluptuous, and fruit-forward. Both produce world-class vintage ports, and the choice between them comes down to whether you prefer intellectual complexity (Taylor's) or sensual pleasure (Fonseca)."
+    },
+    {
+      "question": "Is Fonseca 2017 a good year?",
+      "answer": "2017 is considered one of the great port vintages, widely declared by almost all major houses. The growing season produced wines of exceptional concentration and balance. Fonseca's 2017 is among the finest wines the house has released in recent decades."
+    },
+    {
+      "question": "When should I open Fonseca 2017?",
+      "answer": "While Fonseca's opulent style can be more approachable in relative youth than some houses, this wine will ideally be cellared for 20-30 years before drinking. The optimal window is likely 2040-2065, though it will continue to evolve beautifully well beyond that."
+    }
+  ],
+  "relatedWines": [
+    "taylors-vintage-2017",
+    "quinta-do-noval-vintage-2017",
+    "grahams-vintage-2016",
+    "fonseca-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Fonseca 2017 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Fonseca 2017 Vintage Port. 96/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

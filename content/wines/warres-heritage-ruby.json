@@ -1,0 +1,79 @@
+{
+  "slug": "warres-heritage-ruby",
+  "name": "Warre's Heritage Ruby Port",
+  "producer": "Warre's",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 86,
+  "priceRange": {
+    "low": 10,
+    "high": 14
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/warres-heritage-ruby.png",
+  "tastingNotes": {
+    "appearance": "Bright ruby-red with a youthful purple tinge",
+    "nose": "Fresh red cherry, raspberry, plum, light chocolate, and a hint of floral notes",
+    "palate": "Balanced and approachable — red fruit, cherry cordial, milk chocolate, light spice with soft tannins",
+    "finish": "Medium, clean and fruity with a pleasant cherry sweetness"
+  },
+  "flavorProfile": [
+    "cherry",
+    "raspberry",
+    "plum",
+    "milk chocolate",
+    "red fruit"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Chocolate chip cookies",
+    "Mild blue cheese",
+    "Berry crumble",
+    "Almond cake"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Warre's Heritage Ruby Port is a solid entry-level ruby from the oldest British port house. While it does not aspire to the complexity of reserve rubies or LBVs, it delivers clean, honest fruit character at a price point that makes it ideal for everyday enjoyment and as an introduction to the world of port wine.\n\nThe nose is fresh and inviting, with red cherry, raspberry, and plum at the forefront, joined by light chocolate and a subtle floral note. It is simpler than the reserve rubies from Graham's or Taylor's, but there is a brightness and purity to the fruit that is appealing. On the palate, the wine is balanced and approachable, with red fruit, cherry cordial, and milk chocolate forming an easy-drinking core. The tannins are soft and unobtrusive.\n\nThe finish is medium-length, clean, and fruity, with a pleasant cherry sweetness that does not overstay its welcome. There is no bitterness or harshness — just straightforward, enjoyable port.\n\nWarre's Heritage Ruby is the kind of wine that justifies keeping a bottle always on hand. It is unpretentious, reliable, and genuinely pleasant. It works well slightly chilled on a warm evening, poured over vanilla ice cream, or sipped alongside simple chocolate desserts. For the price, it is difficult to find fault.",
+  "whyWeLoveIt": "An honest, reliable ruby from the oldest British port house — clean fruit, gentle sweetness, and unbeatable value.",
+  "producerInfo": "Warre's is the oldest British port house, established in 1670, and is now part of the Symington Family Estates. The house is known for a style that balances richness with elegance, and its heritage in the Douro spans over 350 years. Warre's owns Quinta da Cavadinha, one of the finest vineyard sites in the Pinhao Valley.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/warres-heritage-ruby-port/123033",
+      "price": 11.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/warres-heritage-ruby-port",
+      "price": 10.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00WARHRBY",
+      "price": 12.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is the difference between Warre's Heritage Ruby and a reserve ruby?",
+      "answer": "Heritage Ruby is a fine ruby — the entry-level category. Reserve rubies like Graham's Six Grapes use higher-quality base wines and receive longer aging, resulting in more depth and complexity. Heritage Ruby is simpler and more fruit-forward, designed for easy, everyday drinking."
+    },
+    {
+      "question": "Is Warre's really the oldest British port house?",
+      "answer": "Yes. Warre's was established in 1670, making it the oldest British port shipping house in the Douro Valley. The house has been producing port continuously for over 350 years and is now part of the Symington Family Estates."
+    },
+    {
+      "question": "How should I serve Warre's Heritage Ruby?",
+      "answer": "Serve it at 14-16 degrees Celsius, slightly below room temperature. Unlike vintage or crusted ports, fine rubies do not need decanting. A standard wine glass or small port glass works well. It is also excellent poured over vanilla ice cream or mixed into a Port Tonic."
+    }
+  ],
+  "relatedWines": [
+    "dows-fine-ruby",
+    "sandeman-ruby-port",
+    "cockburns-fine-ruby"
+  ],
+  "awards": [],
+  "metaTitle": "Warre's Heritage Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Warre's Heritage Ruby Port. 86/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "dows-20-year-tawny",
+  "name": "Dow's 20 Year Old Tawny Port",
+  "producer": "Dow's",
+  "category": "tawny-port",
+  "subcategory": "20-year",
+  "year": null,
+  "rating": 92,
+  "priceRange": {
+    "low": 32,
+    "high": 45
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-20-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Amber-mahogany with golden-olive hints at the rim",
+    "nose": "Roasted pecan, butterscotch, dried orange peel, marzipan, subtle smoke",
+    "palate": "Concentrated toffee, walnut, marmalade, dark honey, white pepper",
+    "finish": "Long and dry, with a distinctive peppery warmth and lingering nut character"
+  },
+  "flavorProfile": [
+    "pecan",
+    "butterscotch",
+    "marmalade",
+    "walnut",
+    "white pepper"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Stilton cheese",
+    "Pecan tart",
+    "Apple crumble with custard",
+    "Charcuterie"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Dow's 20 Year Old Tawny Port is a masterful demonstration of how the house's dry style evolves with extended aging. Two decades in cask have added substantial depth and complexity while preserving the clean, almost austere finish that is Dow's calling card. This is a wine that speaks with quiet authority.\n\nThe nose is richly layered, with roasted pecan and butterscotch at the core, supported by dried orange peel, marzipan, and a subtle smoky quality that adds intrigue. On the palate, concentrated toffee and walnut provide the foundation, while marmalade and dark honey add sweetness that is kept firmly in check by white pepper and the house's characteristic restraint. The texture is silky and the weight substantial without being heavy.\n\nThe finish is where Dow's 20 Year truly distinguishes itself. The long, dry conclusion carries a distinctive peppery warmth that is both invigorating and satisfying. There is a lingering nut character that persists beautifully, inviting contemplation rather than demanding it.\n\nIn the crowded field of 20-year tawnies, Dow's occupies a unique position. It lacks the overt richness of Graham's or the structured formality of Taylor's, instead charting its own course with dry elegance and understated complexity. For drinkers who find many tawny ports too sweet, Dow's 20 Year is a revelation.",
+  "whyWeLoveIt": "The driest of the great 20-year tawnies, offering a sophisticated alternative for those who find most ports too sweet.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style, the driest of any major port house. Part of the Symington Family Estates, Dow's owns the prestigious Quinta do Bomfim and Quinta da Senhora da Ribeira, both in the heart of the Douro Superior.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-20-year-tawny-port/123009",
+      "price": 35.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-20-year-tawny-port",
+      "price": 33.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWS20T",
+      "price": 39.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Why is Dow's 20 Year Tawny considered drier than others?",
+      "answer": "Dow's house style deliberately retains less residual sugar and emphasizes a peppery, clean finish. The master blender selects components that showcase this dryness, creating a tawny that finishes with grip rather than lingering sweetness."
+    },
+    {
+      "question": "Is Dow's 20 Year Tawny good with savory food?",
+      "answer": "Excellent. Its drier profile makes it one of the most food-friendly aged tawnies. It pairs wonderfully with charcuterie, aged cheeses, and even Asian-inspired dishes with umami flavors. It is less common to pair 20-year tawnies with savory courses, but Dow's rewards the experiment."
+    },
+    {
+      "question": "How does the price of Dow's 20 Year compare to competitors?",
+      "answer": "Dow's typically comes in slightly below Graham's and Taylor's at the 20-year level, making it excellent value. The quality difference is negligible — Dow's is simply a less widely known name outside of port circles, which keeps the price competitive."
+    }
+  ],
+  "relatedWines": [
+    "grahams-20-year-tawny",
+    "taylors-20-year-tawny",
+    "dows-30-year-tawny",
+    "cockburns-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's 20 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's 20 Year Old Tawny Port. 92/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

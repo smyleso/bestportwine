@@ -1,0 +1,80 @@
+{
+  "slug": "dows-30-year-tawny",
+  "name": "Dow's 30 Year Old Tawny Port",
+  "producer": "Dow's",
+  "category": "tawny-port",
+  "subcategory": "30-year",
+  "year": null,
+  "rating": 94,
+  "priceRange": {
+    "low": 75,
+    "high": 105
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-30-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Deep olive-tinged mahogany with remarkable translucence",
+    "nose": "Dark roasted coffee, ancient walnut, cigar wrapper, dried fig, caramelized orange, sandalwood",
+    "palate": "Extraordinarily concentrated — bitter almond, dark praline, quince, smoked honey, exotic wood spice",
+    "finish": "Immensely long with Dow's signature dry pepper, fading through layers of coffee and spice"
+  },
+  "flavorProfile": [
+    "dark coffee",
+    "walnut",
+    "dried fig",
+    "quince",
+    "sandalwood"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Aged Comté cheese",
+    "Chocolate fondant",
+    "Salted caramel tart",
+    "Walnuts and dried figs"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Dow's 30 Year Old Tawny Port is a wine of remarkable poise and depth. Three decades of cask aging have distilled the house's characteristically dry style into something of profound complexity, producing a tawny that manages to be both intensely concentrated and remarkably elegant. It is a wine that commands attention without demanding it.\n\nThe nose unfolds gradually, revealing dark roasted coffee, ancient walnut, and cigar wrapper at first, then opening to dried fig, caramelized orange, and sandalwood as it breathes. There is an almost architectural quality to the aromatics, each element occupying its own space with precision. On the palate, the concentration is extraordinary. Bitter almond and dark praline form the core, with quince, smoked honey, and exotic wood spice adding dimension. The texture has been refined by three decades to something approaching weightlessness.\n\nThe finish is vintage Dow's, amplified by time. The signature dry pepper is present, but here it is surrounded by layers of coffee and spice that extend the experience into something genuinely contemplative. This is not a wine you drink quickly. It asks you to slow down, to pay attention, to notice the way each sip evolves.\n\nDow's 30 Year Old represents extraordinary value within the 30-year tawny category. It often retails for less than its Graham's and Taylor's counterparts while delivering comparable complexity. The drier style may not appeal to those who prefer overtly sweet ports, but for those who value restraint and elegance, this is one of the finest tawnies available at any price.",
+  "whyWeLoveIt": "Dow's dry austerity, concentrated by 30 years of aging, produces a tawny of startling depth and intellectual reward.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style, the driest of any major port house. Part of the Symington Family Estates, Dow's owns the prestigious Quinta do Bomfim and Quinta da Senhora da Ribeira, both in the heart of the Douro Superior.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-30-year-tawny-port/123010",
+      "price": 82.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-30-year-tawny-port",
+      "price": 79
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWS30T",
+      "price": 89.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Dow's 30 Year Tawny a good value compared to other 30-year tawnies?",
+      "answer": "Yes, Dow's consistently offers some of the best value in the 30-year category. It typically retails below Graham's and Taylor's equivalents while delivering comparable complexity and depth. The house's lower public profile keeps prices competitive."
+    },
+    {
+      "question": "How does the dry style of Dow's work at the 30-year level?",
+      "answer": "Beautifully. The extended aging adds enough concentration and sweetness to balance the house's natural dryness, creating a wine that is both intensely complex and refreshingly clean on the finish. Many consider the 30-year to be the sweet spot where Dow's style achieves its finest expression."
+    },
+    {
+      "question": "Should I serve Dow's 30 Year Tawny warmer than younger tawnies?",
+      "answer": "Yes, slightly warmer service around 14-16°C allows the complex aromatics to fully express themselves. Overly cold temperatures will mute the nuanced coffee, spice, and wood notes that define this wine."
+    }
+  ],
+  "relatedWines": [
+    "grahams-30-year-tawny",
+    "taylors-30-year-tawny",
+    "dows-20-year-tawny",
+    "grahams-40-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's 30 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's 30 Year Old Tawny Port. 94/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

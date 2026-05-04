@@ -1,0 +1,79 @@
+{
+  "slug": "sandeman-ruby-port",
+  "name": "Sandeman Ruby Port",
+  "producer": "Sandeman",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 85,
+  "priceRange": {
+    "low": 10,
+    "high": 14
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/sandeman-ruby-port.png",
+  "tastingNotes": {
+    "appearance": "Clear ruby-red with a bright, youthful hue",
+    "nose": "Red cherry, blackberry, plum, light cocoa, and a hint of warm spice",
+    "palate": "Smooth and medium-bodied — cherry, raspberry, milk chocolate, gentle sweetness with balanced tannins",
+    "finish": "Medium, smooth with cherry and soft cocoa fading gently"
+  },
+  "flavorProfile": [
+    "cherry",
+    "blackberry",
+    "plum",
+    "cocoa",
+    "raspberry"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Chocolate fondue",
+    "Camembert cheese",
+    "Red berry tart",
+    "Pecan pie"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Sandeman Ruby Port is a reliable, well-made fine ruby from one of the most recognizable names in port wine. The iconic Don silhouette on the label has been a fixture in wine shops for over two centuries, and the wine inside the bottle delivers on the promise of consistent, accessible quality.\n\nThe nose is straightforward and pleasant, with red cherry, blackberry, and plum forming the fruit core, complemented by light cocoa and warm spice. There are no surprises here, but neither are there any flaws — it is clean, well-balanced fruit. On the palate, the wine is smooth and medium-bodied, with cherry and raspberry joined by milk chocolate. The sweetness is gentle rather than aggressive, and the tannins are well-balanced.\n\nThe finish is medium-length, smooth, and easy, with cherry and soft cocoa fading gently. It is not a wine that demands contemplation, but it is one that consistently satisfies.\n\nSandeman Ruby Port succeeds as an accessible, no-fuss port wine that works in almost any casual context. Its wide availability and recognizable branding make it an easy recommendation for newcomers, and its balanced character ensures it pairs well with a range of desserts and cheeses without overwhelming any of them.",
+  "whyWeLoveIt": "One of the most recognizable names in port delivering a smooth, balanced ruby that never disappoints.",
+  "producerInfo": "Sandeman was founded in 1790 by George Sandeman and is one of the most iconic port and sherry houses in the world. The distinctive Don figure — a silhouetted man in a Portuguese student's cape and a Spanish hat — has been the brand's symbol since 1928. The house is now owned by Sogrape Vinhos, Portugal's largest wine company.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/sandeman-ruby-port/123035",
+      "price": 11.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/sandeman-ruby-port",
+      "price": 10.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00SANDRBY",
+      "price": 12.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Who is the figure on the Sandeman label?",
+      "answer": "The iconic silhouette is known as 'The Don' and has been Sandeman's symbol since 1928. It depicts a figure wearing a Portuguese student's cape (representing port) and a Spanish hat (representing sherry), reflecting the house's dual heritage in both port and sherry production."
+    },
+    {
+      "question": "Is Sandeman Ruby Port widely available?",
+      "answer": "Yes. Sandeman is one of the most widely distributed port brands globally. Their ruby port is available in most major supermarkets, wine shops, and online retailers, making it one of the easiest ports to find regardless of where you live."
+    },
+    {
+      "question": "How does Sandeman Ruby compare to other fine rubies?",
+      "answer": "Sandeman Ruby sits comfortably in the middle of the fine ruby category. It is smoother and slightly more polished than some budget options, though it does not quite reach the depth of the better reserve rubies. It is a safe, reliable choice at its price point."
+    }
+  ],
+  "relatedWines": [
+    "dows-fine-ruby",
+    "cockburns-fine-ruby",
+    "warres-heritage-ruby"
+  ],
+  "awards": [],
+  "metaTitle": "Sandeman Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Sandeman Ruby Port. 85/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

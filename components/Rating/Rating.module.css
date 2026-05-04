@@ -1,0 +1,59 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.score {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--wine-stain);
+  line-height: 1;
+}
+
+.scoreLarge {
+  font-size: var(--text-4xl);
+}
+
+.scoreMedium {
+  font-size: var(--text-2xl);
+}
+
+.scoreSmall {
+  font-size: var(--text-lg);
+}
+
+.outOf {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.bar {
+  position: relative;
+  height: 4px;
+  background: var(--gray-200);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  flex: 1;
+  min-width: 60px;
+}
+
+.barFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--wine-stain), var(--gold));
+  border-radius: var(--radius-full);
+  transition: width 1s ease;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}

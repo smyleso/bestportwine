@@ -1,0 +1,79 @@
+{
+  "slug": "quinta-do-noval-fine-ruby",
+  "name": "Quinta do Noval Fine Ruby Port",
+  "producer": "Quinta do Noval",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 86,
+  "priceRange": {
+    "low": 11,
+    "high": 15
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/quinta-do-noval-fine-ruby.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby with a vivid crimson edge",
+    "nose": "Ripe red fruit, plum, blackberry, subtle floral notes, and a hint of dark chocolate",
+    "palate": "Elegant and balanced — red and black fruit, cherry, gentle chocolate, moderate sweetness with refined tannins",
+    "finish": "Medium, polished and clean with lingering red fruit and a delicate spice note"
+  },
+  "flavorProfile": [
+    "red fruit",
+    "plum",
+    "blackberry",
+    "cherry",
+    "dark chocolate"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Cheese board",
+    "Chocolate torte",
+    "Poached pears",
+    "Toasted almonds"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Quinta do Noval Fine Ruby Port carries the elegance and refinement that one would expect from this storied estate, even at the most accessible level of their range. Noval is one of the Douro's great single-estate producers, and their fine ruby benefits from the same attention to quality that defines their legendary Nacional bottlings.\n\nThe nose is clean and attractive, with ripe red fruit, plum, and blackberry at the forefront, accompanied by subtle floral notes and a hint of dark chocolate. It is less bold than some fine rubies, but there is a polish and refinement that sets it apart. On the palate, the wine is elegant and balanced, with red and black fruit, cherry, and gentle chocolate forming a harmonious whole. The tannins are refined rather than simply soft, and the sweetness is measured.\n\nThe finish is medium-length, polished and clean, with lingering red fruit and a delicate spice note. There is a sense of composure about this wine that speaks to Noval's winemaking philosophy.\n\nQuinta do Noval Fine Ruby is a fine ruby for those who value elegance over power. It may not have the exuberance of Fonseca or the richness of Graham's at this level, but its poise and balance make it a versatile companion for food and a dignified introduction to one of the Douro's most respected estates.",
+  "whyWeLoveIt": "Estate-level polish in a fine ruby — Noval's trademark elegance shines through even at their most accessible price point.",
+  "producerInfo": "Quinta do Noval is one of the most prestigious estates in the Douro Valley, with a history stretching back to 1715. The estate is best known for Nacional, one of the rarest and most expensive ports in the world, made from ungrafted pre-phylloxera vines. Noval is now owned by AXA Millesimes and managed by Christian Seely, with winemaking by Carlos Agrellos.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/quinta-do-noval-fine-ruby-port/123038",
+      "price": 12.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/quinta-do-noval-fine-ruby-port",
+      "price": 11.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NOVALFR",
+      "price": 14.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is Quinta do Noval Nacional?",
+      "answer": "Nacional is Quinta do Noval's most legendary wine, made from a tiny plot of ungrafted pre-phylloxera vines within the estate. It is produced only in exceptional vintage years and is one of the rarest, most expensive, and most critically acclaimed ports in existence. The fine ruby is obviously a completely different wine, but it comes from the same estate."
+    },
+    {
+      "question": "Is Quinta do Noval a single estate?",
+      "answer": "Yes. Unlike many port houses that source grapes from multiple quintas across the Douro, Quinta do Noval is a single-estate producer based in the Pinhao Valley. All of their wines come from their own vineyards, which gives them a distinctive house character."
+    },
+    {
+      "question": "How does Noval Fine Ruby compare to their LBV?",
+      "answer": "Noval's LBV is a significant step up in complexity, concentration, and length. The fine ruby offers a taste of the estate's elegant style at a lower price, but the LBV delivers genuine vintage port character with considerably more depth and ageability."
+    }
+  ],
+  "relatedWines": [
+    "niepoort-ruby-port",
+    "warres-heritage-ruby",
+    "sandeman-ruby-port"
+  ],
+  "awards": [],
+  "metaTitle": "Quinta do Noval Fine Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Quinta do Noval Fine Ruby Port. 86/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

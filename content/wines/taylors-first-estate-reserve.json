@@ -1,0 +1,79 @@
+{
+  "slug": "taylors-first-estate-reserve",
+  "name": "Taylor's First Estate Reserve Ruby Port",
+  "producer": "Taylor's",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 13,
+    "high": 18
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-first-estate-reserve.png",
+  "tastingNotes": {
+    "appearance": "Deep crimson-ruby with a purple edge, opaque and youthful",
+    "nose": "Blackcurrant, ripe cherry, wild herbs, cedar, and a touch of dark chocolate",
+    "palate": "Structured and vibrant — black fruit, bramble, dark plum, graphite minerality with firm tannins",
+    "finish": "Medium-long, firm and clean with persistent berry fruit and a hint of cedar"
+  },
+  "flavorProfile": [
+    "blackcurrant",
+    "cherry",
+    "bramble",
+    "dark plum",
+    "cedar"
+  ],
+  "body": "medium-full",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Mature cheddar",
+    "Dark chocolate brownies",
+    "Roast duck",
+    "Walnut and fig tart"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Taylor's First Estate Reserve Ruby Port is a textbook example of the Taylor's house style applied to the reserve ruby category. Where Graham's leans into opulence and generosity, Taylor's has always favored structure, precision, and a certain austere elegance, and First Estate captures that identity clearly.\n\nThe nose leads with blackcurrant and ripe cherry, joined by wild herbs, cedar, and just a touch of dark chocolate. It is more restrained than some reserve rubies, which may disappoint those seeking immediate sweetness but rewards those who appreciate nuance. On the palate, the wine is structured and vibrant, with black fruit, bramble, and dark plum forming the core. There is a graphite minerality that is distinctly Taylor's, and the tannins are firmer than most wines at this level.\n\nThe finish is medium-long, firm, and clean, with persistent berry fruit and a hint of cedar that lingers. It has a precision that sets it apart from more fruit-forward competitors.\n\nFirst Estate Reserve is the ideal reserve ruby for drinkers who prefer their port on the drier, more structured side of the spectrum. It pairs exceptionally well with cheese and nut-based desserts, where its firmer tannins and moderate sweetness complement rather than compete with the food. It is also an excellent introduction to the broader Taylor's range.",
+  "whyWeLoveIt": "Taylor's signature structure and precision in a reserve ruby format — elegant, firm, and food-friendly.",
+  "producerInfo": "Taylor Fladgate is one of the oldest and most prestigious port houses, founded in 1692. The house is known for its structured, age-worthy style and owns some of the finest vineyard land in the Douro, including Quinta de Vargellas and Quinta de Terra Feita. Taylor's vintage ports are among the most collected wines in the category.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-first-estate-reserve-port/123031",
+      "price": 14.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-first-estate-reserve-ruby-port",
+      "price": 13.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYFER1",
+      "price": 16.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does Taylor's First Estate compare to Graham's Six Grapes?",
+      "answer": "Both are excellent reserve rubies, but they represent different philosophies. Taylor's First Estate is more structured, drier, and mineral-driven, while Graham's Six Grapes is richer, sweeter, and more fruit-forward. Your preference will depend on whether you lean toward elegance or opulence."
+    },
+    {
+      "question": "Is Taylor's First Estate the same as Taylor's Fine Ruby?",
+      "answer": "No. First Estate is a reserve ruby, which uses higher-quality wines and receives longer aging than the basic fine ruby. The result is greater depth, complexity, and a more polished texture."
+    },
+    {
+      "question": "Can Taylor's First Estate age in bottle?",
+      "answer": "Reserve rubies are designed to be enjoyed on release and do not improve significantly with bottle age. The wine is at its best within 2-3 years of purchase, though it will not deteriorate quickly if stored properly."
+    }
+  ],
+  "relatedWines": [
+    "grahams-six-grapes-reserve",
+    "fonseca-bin-27-reserve",
+    "taylors-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's First Estate Reserve Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's First Estate Reserve Ruby Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

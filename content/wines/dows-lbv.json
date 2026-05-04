@@ -1,0 +1,80 @@
+{
+  "slug": "dows-lbv",
+  "name": "Dow's Late Bottled Vintage Port",
+  "producer": "Dow's",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 14,
+    "high": 19
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-lbv.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby with garnet highlights",
+    "nose": "Dark cherry, black plum, subtle pepper, dried herbs, touch of dark chocolate",
+    "palate": "Firm and structured — blackberry, plum skin, dark spice, assertive tannins, dry minerality",
+    "finish": "Medium with Dow's trademark peppery dryness and clean, crisp closure"
+  },
+  "flavorProfile": [
+    "dark cherry",
+    "black plum",
+    "pepper",
+    "dried herbs",
+    "dark spice"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Grilled steak",
+    "Hard aged cheeses",
+    "Game pie",
+    "Dark chocolate with chili"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Dow's Late Bottled Vintage Port carries the house's characteristically dry, peppery style into the LBV category with uncompromising fidelity. This is a port that will not try to seduce you with sweetness. Instead, it offers structure, restraint, and a food-friendliness that sets it apart from more fruit-forward competitors.\n\nThe nose presents dark cherry and black plum with subtle pepper, dried herbs, and a touch of dark chocolate. It is more savory and restrained than most LBVs, telegraphing the dry style that follows. On the palate, the wine is firm and structured, with blackberry and plum skin providing the fruit foundation, dark spice adding complexity, and assertive tannins carrying a dry minerality that is unmistakably Dow's.\n\nThe finish features the house's trademark peppery dryness with a clean, crisp closure that practically begs for food. This is not a port to sip on its own; it comes alive at the dinner table.\n\nDow's LBV is the most food-friendly wine in the LBV category. While it may lack the immediate appeal of Graham's richness or Fonseca's exoticism, its dry structure makes it a more versatile partner for savory dishes. At its price point, it is a genuine bargain for those who appreciate the drier side of port.",
+  "whyWeLoveIt": "The driest, most food-friendly LBV available, purpose-built for the dinner table.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style, the driest of any major port house. Part of the Symington Family Estates, Dow's applies its dry philosophy consistently across the range, making their LBV a distinctive outlier in a category that often favors sweetness.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-lbv-port/123029",
+      "price": 15.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-lbv-port",
+      "price": 14.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWSLBV",
+      "price": 17.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Why does Dow's LBV taste drier than other LBVs?",
+      "answer": "Dow's house style emphasizes dryness across their entire range. Their master blender selects components and manages the fortification process to produce wines with less residual sweetness and more tannic grip than competitors. This is a deliberate stylistic choice, not a quality issue."
+    },
+    {
+      "question": "Is Dow's LBV good with steak?",
+      "answer": "Excellent with steak. The wine's dry, structured character and assertive tannins complement red meat beautifully. It is one of the few LBV ports we actively recommend as a dinner wine rather than just a dessert wine."
+    },
+    {
+      "question": "How does Dow's LBV compare in price to competitors?",
+      "answer": "Dow's LBV typically sits at the lower end of the premium LBV price range, making it one of the best values in the category. The quality is competitive with wines costing several dollars more."
+    }
+  ],
+  "relatedWines": [
+    "grahams-lbv",
+    "taylors-lbv",
+    "dows-10-year-tawny",
+    "dows-fine-ruby"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's Late Bottled Vintage Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

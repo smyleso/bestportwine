@@ -1,0 +1,80 @@
+{
+  "slug": "ramos-pinto-white-port",
+  "name": "Ramos Pinto White Port",
+  "producer": "Ramos Pinto",
+  "category": "white-port",
+  "subcategory": "medium-dry",
+  "year": null,
+  "rating": 86,
+  "priceRange": {
+    "low": 11,
+    "high": 15
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/ramos-pinto-white-port.png",
+  "tastingNotes": {
+    "appearance": "Light gold with a pale straw hue",
+    "nose": "White peach, orange blossom, light honey, dried apricot, faint nutty note",
+    "palate": "Off-dry and smooth — stone fruit, honeyed almond, citrus, gentle sweetness, balanced acidity",
+    "finish": "Medium with a pleasant honeyed warmth and clean citrus aftertaste"
+  },
+  "flavorProfile": [
+    "white peach",
+    "honey",
+    "almond",
+    "citrus",
+    "stone fruit"
+  ],
+  "body": "medium",
+  "sweetness": "off-dry",
+  "foodPairings": [
+    "Melon and prosciutto",
+    "Light fruit desserts",
+    "Tonic water with orange peel",
+    "Mixed nuts"
+  ],
+  "servingTemp": "8-10°C",
+  "review": "Ramos Pinto White Port is a pleasant, off-dry white port that bridges the gap between the bone-dry style of Churchill's and the overtly sweet traditional white ports. Its moderate sweetness makes it versatile and approachable, though less crisp than the drier alternatives.\n\nThe nose is soft and appealing, with white peach and orange blossom joined by light honey, dried apricot, and a faint nutty note. It is gentle rather than assertive, setting expectations for what follows. On the palate, the wine is off-dry and smooth, with stone fruit and honeyed almond providing the flavor core, citrus adding brightness, and balanced acidity preventing the sweetness from becoming cloying.\n\nThe finish is medium with a pleasant honeyed warmth and a clean citrus aftertaste. It is easy-drinking and undemanding.\n\nRamos Pinto White Port is the choice for those who find the bone-dry white ports too austere. Its slight sweetness makes it more approachable, and it works well in a Port and Tonic where the tonic provides additional dryness. It is also a pleasant sipper on its own, served ice-cold on a warm afternoon.",
+  "whyWeLoveIt": "A versatile off-dry white port that bridges the gap between austere and sweet, making it an accessible aperitif for all palates.",
+  "producerInfo": "Ramos Pinto was founded in 1880 by Adriano Ramos Pinto and is now owned by the Champagne house Louis Roederer. The house owns several prime quintas in the Douro and has a strong reputation for both port and Douro table wines.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/ramos-pinto-white-port/123050",
+      "price": 12.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/ramos-pinto-white-port",
+      "price": 11.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00RAMOPWP",
+      "price": 13.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Ramos Pinto White Port dry or sweet?",
+      "answer": "It is off-dry, sitting between the bone-dry style of Churchill's and traditional sweet white port. There is a noticeable honeyed sweetness, but it is balanced by good acidity. It will taste sweet to those accustomed to dry wines but restrained compared to traditional sweet white ports."
+    },
+    {
+      "question": "Who owns Ramos Pinto?",
+      "answer": "Ramos Pinto has been owned by the Champagne house Louis Roederer since 1990. The Roederer investment has brought additional resources while the house maintains its independent identity and winemaking approach."
+    },
+    {
+      "question": "Can I serve Ramos Pinto White Port as an aperitif?",
+      "answer": "Yes, especially if you prefer a slightly sweeter aperitif. Serve it well-chilled at 8-10 degrees Celsius. It also makes a gentler Port and Tonic for those who find the dry versions too austere."
+    }
+  ],
+  "relatedWines": [
+    "kopke-white-port",
+    "churchill-dry-white-port",
+    "taylors-chip-dry-white",
+    "niepoort-dry-white-port"
+  ],
+  "awards": [],
+  "metaTitle": "Ramos Pinto White Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Ramos Pinto White Port. 86/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

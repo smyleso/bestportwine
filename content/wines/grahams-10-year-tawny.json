@@ -1,0 +1,79 @@
+{
+  "slug": "grahams-10-year-tawny",
+  "name": "Graham's 10 Year Old Tawny Port",
+  "producer": "Graham's",
+  "category": "tawny-port",
+  "subcategory": "10-year",
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 20,
+    "high": 30
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-10-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Warm tawny amber with golden highlights",
+    "nose": "Toasted almonds, dried apricot, hints of vanilla and butterscotch",
+    "palate": "Smooth caramel, hazelnut praline, orange zest, light spice",
+    "finish": "Medium-long, warm and clean with lingering nutty sweetness"
+  },
+  "flavorProfile": [
+    "caramel",
+    "toasted almond",
+    "dried apricot",
+    "vanilla"
+  ],
+  "body": "medium",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Apple tart",
+    "Pecan pie",
+    "Aged cheddar",
+    "Salted caramel desserts"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Graham's 10 Year Old Tawny is a textbook introduction to the world of aged tawny port. It manages to deliver genuine complexity at a price point that makes it accessible to newcomers and satisfying for seasoned enthusiasts alike. The blend draws from wines aged in seasoned oak casks at Graham's Lodge in Vila Nova de Gaia, where the cool, humid conditions of the riverside cellars allow for a graceful, unhurried maturation.\n\nOn the nose, this is immediately inviting. Toasted almonds and dried apricot dominate, but there is a subtle undercurrent of vanilla and butterscotch that gives it a certain warmth before the wine even touches your lips. The palate follows through beautifully, offering smooth caramel, a distinct hazelnut praline character, and a citrus brightness from orange zest that prevents the sweetness from becoming cloying.\n\nWhat distinguishes Graham's from many of its competitors at the 10-year level is the balance. The sweetness is restrained, the acidity is well-judged, and the finish is clean and warm without any harshness. It is a port that rewards both casual sipping and deliberate contemplation.\n\nFor the price, this remains one of the best entry points into aged tawny port. It outperforms many wines that cost considerably more, and it pairs remarkably well with a range of desserts and cheeses. A reliable bottle to keep on hand.",
+  "whyWeLoveIt": "The best gateway into aged tawny port, delivering complexity and balance that punch well above its price.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's owns several premium quintas including Quinta dos Malvedos and Quinta do Tua. The house is now part of the Symington Family Estates, which has been involved in port production for over 14 generations.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-10-year-tawny-port/123001",
+      "price": 22.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-10-year-tawny-port",
+      "price": 21.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAH10T",
+      "price": 25.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How long does Graham's 10 Year Tawny last after opening?",
+      "answer": "Tawny ports are aged oxidatively, so they are more resilient to air than vintage or ruby ports. Expect Graham's 10 Year Tawny to remain in good condition for 3-4 weeks after opening if kept sealed in a cool, dark place."
+    },
+    {
+      "question": "Should I decant Graham's 10 Year Tawny?",
+      "answer": "No, decanting is unnecessary for tawny ports. The wine has already been aged in cask and is ready to drink straight from the bottle. Simply serve it slightly chilled."
+    },
+    {
+      "question": "Is Graham's 10 Year Tawny a good gift?",
+      "answer": "Absolutely. The elegant packaging, accessible flavor profile, and reasonable price make it an excellent gift for both port enthusiasts and those new to the category."
+    }
+  ],
+  "relatedWines": [
+    "grahams-20-year-tawny",
+    "taylors-10-year-tawny",
+    "warres-otima-10-year-tawny",
+    "niepoort-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's 10 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's 10 Year Old Tawny Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

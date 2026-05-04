@@ -1,0 +1,79 @@
+{
+  "slug": "dows-10-year-tawny",
+  "name": "Dow's 10 Year Old Tawny Port",
+  "producer": "Dow's",
+  "category": "tawny-port",
+  "subcategory": "10-year",
+  "year": null,
+  "rating": 89,
+  "priceRange": {
+    "low": 18,
+    "high": 25
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-10-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Clear tawny-amber with bright copper highlights",
+    "nose": "Dried apricot, honey, toasted almond, light vanilla, citrus zest",
+    "palate": "Smooth caramel, hazelnut, dried peach, subtle orange blossom",
+    "finish": "Medium-length with a characteristically dry, almost peppery close"
+  },
+  "flavorProfile": [
+    "dried apricot",
+    "honey",
+    "hazelnut",
+    "caramel"
+  ],
+  "body": "medium",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Almond biscotti",
+    "Manchego cheese",
+    "Fruit tarts",
+    "Baklava"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Dow's 10 Year Old Tawny Port carries the house's famously dry disposition into the aged tawny category with admirable conviction. This is a wine that prioritizes structure and freshness over richness, making it one of the more restrained and elegant 10-year tawnies available. It is a style that has earned Dow's a devoted following.\n\nThe nose is bright and inviting, led by dried apricot and honey with toasted almond and light vanilla providing depth. A wisp of citrus zest adds a refreshing lift that immediately sets the tone. On the palate, smooth caramel and hazelnut are balanced by dried peach and a subtle orange blossom note that gives the wine a floral dimension uncommon at this level.\n\nThe finish is unmistakably Dow's. There is a dry, almost peppery close that cleans the palate and prevents any sense of cloying sweetness. This characteristic makes the wine extremely food-friendly and remarkably moreish. You find yourself reaching for the glass again before you have consciously decided to do so.\n\nAt its price point, Dow's 10 Year Old is a genuine bargain. It may not have the immediate richness of Graham's equivalent, but its drier style and elegant restraint make it a more versatile pour. This is a tawny that works equally well as an aperitif, a dessert companion, or a contemplative nightcap.",
+  "whyWeLoveIt": "Dow's signature dry restraint makes this 10-year tawny one of the most versatile and food-friendly options in its class.",
+  "producerInfo": "Dow's has been producing port since 1798 and is known for its distinctively dry style, the driest of any major port house. Part of the Symington Family Estates, Dow's owns the prestigious Quinta do Bomfim and Quinta da Senhora da Ribeira, both in the heart of the Douro Superior.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-10-year-tawny-port/123008",
+      "price": 19.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-10-year-tawny-port",
+      "price": 18.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWS10T",
+      "price": 22.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Dow's 10 Year Tawny drier than other ports?",
+      "answer": "Yes, Dow's is known as the driest of the major port houses. Their 10 Year Tawny has noticeably less residual sweetness than equivalents from Graham's or Fonseca, with a characteristically peppery, dry finish."
+    },
+    {
+      "question": "What makes Dow's different from Graham's and Taylor's?",
+      "answer": "All three are owned by the Symington family but maintain distinct styles. Dow's is the driest and most restrained, Taylor's is structured with moderate sweetness, and Graham's is the richest and most opulent. They share quality standards but differ significantly in personality."
+    },
+    {
+      "question": "Can I use Dow's 10 Year Tawny in cocktails?",
+      "answer": "While we would recommend drinking it on its own or with food, tawny port does work in certain cocktails. It pairs well with whiskey in a Port Old Fashioned, or can be used in place of vermouth in a Manhattan variation."
+    }
+  ],
+  "relatedWines": [
+    "dows-20-year-tawny",
+    "grahams-10-year-tawny",
+    "taylors-10-year-tawny",
+    "warres-otima-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's 10 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's 10 Year Old Tawny Port. 89/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

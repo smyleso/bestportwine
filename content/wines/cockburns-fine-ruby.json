@@ -1,0 +1,79 @@
+{
+  "slug": "cockburns-fine-ruby",
+  "name": "Cockburn's Fine Ruby Port",
+  "producer": "Cockburn's",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 85,
+  "priceRange": {
+    "low": 9,
+    "high": 12
+  },
+  "abv": 19,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/cockburns-fine-ruby.png",
+  "tastingNotes": {
+    "appearance": "Medium ruby with a bright, clear appearance",
+    "nose": "Red cherry, cranberry, plum, a touch of cocoa, and gentle spice",
+    "palate": "Light and fresh — red fruit, cherry, light chocolate, moderate sweetness with smooth tannins",
+    "finish": "Short to medium, clean and fresh with a pleasant fruity sweetness"
+  },
+  "flavorProfile": [
+    "cherry",
+    "cranberry",
+    "plum",
+    "cocoa",
+    "red fruit"
+  ],
+  "body": "medium",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Chocolate truffles",
+    "Fruit cake",
+    "Mild cheddar",
+    "Shortbread biscuits"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Cockburn's Fine Ruby Port is a classic entry-level port from one of the most storied houses in the Douro. While Cockburn's is perhaps best known for their vintage ports from legendary years, their fine ruby demonstrates that the house can deliver honest, enjoyable wine at the most accessible end of the spectrum.\n\nThe nose is light and fresh, with red cherry, cranberry, and plum forming a pleasant fruit profile, accompanied by a touch of cocoa and gentle spice. It is not complex, but it is well-made and inviting. On the palate, the wine is lighter than many fine rubies, with red fruit and cherry at the core, light chocolate adding a bit of roundness, and smooth tannins that keep things easy and approachable. The sweetness is moderate — less assertive than some competitors.\n\nThe finish is short to medium, clean and fresh, with a pleasant fruity sweetness that does not linger excessively. The lower alcohol (19% versus the more common 19.5-20%) contributes to its lighter, more refreshing character.\n\nCockburn's Fine Ruby is an ideal starting point for anyone curious about port. Its lighter body and moderate sweetness make it less intimidating than richer, more intense rubies, and its price makes experimentation painless. It is also a natural choice for cooking, where its clean fruit character enhances sauces and desserts without overwhelming other ingredients.",
+  "whyWeLoveIt": "A lighter, fresher take on fine ruby from a legendary port house — approachable, clean, and perfect for newcomers.",
+  "producerInfo": "Cockburn's was founded in 1815 and has been one of the most important port houses in the Douro Valley for over two centuries. The house is particularly celebrated for its vintage ports from the 1927, 1955, and 1963 vintages. Cockburn's is now part of the Symington Family Estates, which acquired the brand in 2010.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/cockburns-fine-ruby-port/123036",
+      "price": 10.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/cockburns-fine-ruby-port",
+      "price": 9.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00COCKFRB",
+      "price": 11.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How do you pronounce Cockburn's?",
+      "answer": "It is pronounced 'CO-burns' — the 'ck' is silent. This is a common point of confusion, but the traditional British pronunciation drops the 'ck' entirely."
+    },
+    {
+      "question": "Is Cockburn's Fine Ruby the same quality as their vintage port?",
+      "answer": "No. Fine ruby is the entry-level category, made from younger, less concentrated wines. Cockburn's vintage ports, which are only declared in exceptional years, are among the finest wines produced in the Douro. The fine ruby offers a taste of the house style at a fraction of the cost."
+    },
+    {
+      "question": "Why is Cockburn's Fine Ruby lower in alcohol than most ports?",
+      "answer": "At 19% ABV, Cockburn's Fine Ruby is slightly lower than the more common 19.5-20% seen in many ports. This reflects the house's traditional style and contributes to the wine's lighter, fresher character. The legal minimum for port wine is 19% ABV."
+    }
+  ],
+  "relatedWines": [
+    "dows-fine-ruby",
+    "sandeman-ruby-port",
+    "warres-heritage-ruby"
+  ],
+  "awards": [],
+  "metaTitle": "Cockburn's Fine Ruby Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Cockburn's Fine Ruby Port. 85/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

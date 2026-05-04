@@ -1,0 +1,79 @@
+{
+  "slug": "grahams-20-year-tawny",
+  "name": "Graham's 20 Year Old Tawny Port",
+  "producer": "Graham's",
+  "category": "tawny-port",
+  "subcategory": "20-year",
+  "year": null,
+  "rating": 93,
+  "priceRange": {
+    "low": 35,
+    "high": 50
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-20-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Deep amber-gold with a burnished copper rim",
+    "nose": "Butterscotch, dried apricot, toasted almond, subtle orange peel and cinnamon",
+    "palate": "Rich caramel, walnut, candied orange peel, toffee, delicate spice",
+    "finish": "Long, warm, and elegantly fading with persistent nutty sweetness"
+  },
+  "flavorProfile": [
+    "butterscotch",
+    "dried fruit",
+    "nuts",
+    "caramel"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Stilton cheese",
+    "Creme brulee",
+    "Roasted nuts",
+    "Dark chocolate mousse"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Graham's 20 Year Old Tawny Port is a benchmark expression of what two decades of patient cask aging can achieve. This is the sweet spot in the Graham's tawny range, where the house's signature richness meets the kind of layered complexity that only extended barrel time can deliver. The blend is a carefully calibrated selection of wines from multiple vintages, harmonized to represent a consistent house style that has earned global recognition.\n\nThe nose is immediately captivating. Waves of butterscotch and dried apricot arrive first, followed by toasted almond and a subtle interplay of orange peel and cinnamon. There is a depth here that the 10 Year only hints at. On the palate, the wine unfolds with rich caramel, walnut, candied orange peel, and toffee, all supported by a delicate spice note that gives the wine its backbone. The acidity is perfectly calibrated, providing lift and preventing the sweetness from overwhelming.\n\nThe finish is where this wine truly announces itself. It is long, warm, and elegantly fading, with a persistent nutty sweetness that lingers well after the last sip. This is a port built for contemplation, best enjoyed slowly in the company of good conversation or a fine cheese board.\n\nGraham's 20 Year Old represents exceptional value in the aged tawny category. It competes favorably with wines that cost significantly more, and it remains one of our most recommended ports for anyone looking to explore the richer end of the tawny spectrum without venturing into the rarefied pricing of 30 and 40 year expressions.",
+  "whyWeLoveIt": "The quintessential 20-year tawny, balancing Graham's signature richness with two decades of layered, nutty complexity.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's owns several premium quintas including Quinta dos Malvedos and Quinta do Tua. The house is now part of the Symington Family Estates, which has been involved in port production for over 14 generations.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-20-year-tawny-port/123002",
+      "price": 39.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-20-year-tawny-port",
+      "price": 36.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAH20T",
+      "price": 44.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How long does Graham's 20 Year Tawny last after opening?",
+      "answer": "Tawny ports are oxidative wines and can last 4-6 weeks after opening when stored sealed in a cool, dark place. The 20 Year is particularly resilient thanks to its extended cask aging."
+    },
+    {
+      "question": "What is the difference between Graham's 10 and 20 Year Tawny?",
+      "answer": "The 20 Year offers significantly more complexity, depth, and length. While the 10 Year is bright and approachable, the 20 Year develops deeper caramel, nut, and spice notes from the additional decade of barrel aging, with a notably longer finish."
+    },
+    {
+      "question": "Can I cellar Graham's 20 Year Tawny?",
+      "answer": "Tawny ports are blended and aged in cask before bottling, so they are ready to drink immediately. Unlike vintage port, they do not improve with further bottle aging. Enjoy within a year or two of purchase for the freshest expression."
+    }
+  ],
+  "relatedWines": [
+    "dows-20-year-tawny",
+    "taylors-20-year-tawny",
+    "grahams-30-year-tawny",
+    "sandeman-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's 20 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's 20 Year Old Tawny Port. 93/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

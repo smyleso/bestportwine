@@ -1,0 +1,79 @@
+{
+  "slug": "grahams-vintage-2016",
+  "name": "Graham's Vintage Port 2016",
+  "producer": "Graham's",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2016,
+  "rating": 95,
+  "priceRange": {
+    "low": 75,
+    "high": 110
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-vintage-2016.png",
+  "tastingNotes": {
+    "appearance": "Deep opaque purple-black with a narrow violet rim",
+    "nose": "Ripe blackberry, black plum, dark rose, cocoa, dried herbs, subtle mint",
+    "palate": "Lush and concentrated — black cherry, cassis, bitter chocolate, fig paste, velvety tannins",
+    "finish": "Very long and generous, with waves of dark fruit, chocolate, and warm spice"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "black plum",
+    "dark chocolate",
+    "cassis",
+    "fig"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared and enjoyed on its own",
+    "Aged Stilton (when mature)",
+    "Dark chocolate"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Graham's 2016 Vintage Port is a quintessential expression of the house's famously lush, generous style. The 2016 vintage was not as widely declared as 2017, making this a more selective release that showcases the very best of what Graham's top quintas, Malvedos and Tua, produced that year. The result is a wine of extraordinary richness and seductive charm.\n\nThe nose is immediately captivating. Ripe blackberry and black plum are joined by dark rose, cocoa, dried herbs, and a subtle mint note that adds freshness to the opulence. This is Graham's at its most perfumed and alluring. On the palate, the wine is lush and deeply concentrated, offering black cherry, cassis, bitter chocolate, and fig paste, all wrapped in velvety tannins that are characteristically more approachable than those of Taylor's or Dow's. The texture is almost creamy.\n\nThe finish is very long and generous, unfolding in waves of dark fruit, chocolate, and warm spice. Where Taylor's 2017 impresses with structure and mineral tension, Graham's 2016 seduces with richness and depth. The tannins are ripe and sweet, promising relatively earlier accessibility while still offering decades of cellaring potential.\n\nGraham's 2016 is a stunning vintage port that will appeal to those who prize opulence and generosity in their wines. It is not as monumental as some Taylor's or Fonseca releases, but its sheer pleasure factor is hard to resist. This is a wine that will be magnificent with 20-30 years of cellaring, but may also reward the impatient sooner than more austere releases.",
+  "whyWeLoveIt": "Graham's signature opulence reaches its fullest expression in this deeply seductive 2016 vintage.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's owns several premium quintas including Quinta dos Malvedos and Quinta do Tua. Their vintage ports are consistently among the most lush and immediately appealing of the major houses.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-vintage-port-2016/123016",
+      "price": 82.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-vintage-port-2016",
+      "price": 78
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAHV16",
+      "price": 89.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does the 2016 vintage compare to 2017 for Graham's?",
+      "answer": "The 2016 is a more selective release, not universally declared. Graham's chose to declare in 2016 rather than 2017, which is relatively unusual. The 2016 is rich and opulent in classic Graham's style, while 2017 releases from other houses tend to be more structured. Both are excellent vintages."
+    },
+    {
+      "question": "When will Graham's 2016 Vintage be ready to drink?",
+      "answer": "Graham's vintage ports tend to be more approachable earlier than Taylor's or Dow's, thanks to the house's riper, more generous tannin structure. Expect this wine to start showing well around 2035-2040, with a long drinking window extending to 2060 and beyond."
+    },
+    {
+      "question": "Is Graham's 2016 a good investment wine?",
+      "answer": "Vintage port from top houses has historically been an excellent store of value. Graham's 2016, as a selectively declared vintage, has scarcity value and the quality to appreciate over time. However, as with any wine investment, proper storage is essential."
+    }
+  ],
+  "relatedWines": [
+    "taylors-vintage-2017",
+    "dows-vintage-2016",
+    "warres-vintage-2016",
+    "fonseca-vintage-2017"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's 2016 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's 2016 Vintage Port. 95/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

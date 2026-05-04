@@ -1,0 +1,78 @@
+{
+  "slug": "offley-rose-port",
+  "name": "Offley Rosé Port",
+  "producer": "Offley",
+  "category": "rose-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 84,
+  "priceRange": {
+    "low": 10,
+    "high": 14
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/offley-rose-port.png",
+  "tastingNotes": {
+    "appearance": "Light salmon-pink with a clean, bright appearance",
+    "nose": "Simple strawberry, candy, light raspberry, subtle floral note",
+    "palate": "Sweet and straightforward — strawberry, cherry, light berry fruit, moderate acidity, soft texture",
+    "finish": "Short and sweet with a pleasant berry candy character"
+  },
+  "flavorProfile": [
+    "strawberry",
+    "cherry",
+    "raspberry",
+    "candy",
+    "berry"
+  ],
+  "body": "light",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Fruit salad",
+    "Vanilla ice cream",
+    "Simple desserts",
+    "Tonic water"
+  ],
+  "servingTemp": "4-8°C",
+  "review": "Offley Rose Port is a simple, straightforward pink port that offers uncomplicated refreshment at an accessible price. It does not aspire to the elegance of Warre's Otima or the vibrancy of Croft Pink, but it delivers honest, pleasant drinking for casual occasions.\n\nThe nose is simple and appealing, with strawberry and candy joined by light raspberry and a subtle floral note. There is nothing complex here, just clean, sweet fruit. On the palate, the wine is sweet and straightforward, with strawberry, cherry, and light berry fruit providing immediate pleasure, moderate acidity adding a touch of freshness, and soft texture making it easy to drink.\n\nThe finish is short and sweet with a pleasant berry candy character. It is designed for immediate, uncomplicated enjoyment.\n\nOffley Rose Port is the entry-level option in the rose port category. Its lower price makes it ideal for parties and large gatherings where premium wines would be wasted. It works well over ice or mixed with tonic water, and its sweet, approachable character will please those who prefer their drinks on the sweeter side. It is not a wine for analysis, but it fulfills its purpose with pleasant efficiency.",
+  "whyWeLoveIt": "The most affordable rose port on the market, delivering simple, sweet refreshment for casual occasions and parties.",
+  "producerInfo": "Offley is a historic port house founded in 1737 by William Offley. The house has had a varied history and is now owned by Sogrape Vinhos. Offley produces a full range of port wines, with their rose port offering an accessible entry point to the category.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/offley-rose-port/123055",
+      "price": 10.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/offley-rose-port",
+      "price": 10.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00OFFLYRP",
+      "price": 12.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Offley Rose Port sweet?",
+      "answer": "It is on the sweeter side of the rose port spectrum. If you prefer your pink port drier, consider Taylor's First Estate Rose or Warre's Otima Rose. If you enjoy sweeter drinks, Offley will suit your palate."
+    },
+    {
+      "question": "What is the best way to serve Offley Rose?",
+      "answer": "Serve very cold, over ice, or mixed with tonic water and fresh fruit. Its simple, sweet character makes it ideal for cocktails and mixed drinks. It is not really designed for sipping on its own unless you enjoy sweeter wines."
+    },
+    {
+      "question": "Is Offley a reputable port house?",
+      "answer": "Yes, Offley has been producing port since 1737 and has a long, respectable history. The house is now part of the Sogrape group and produces a wide range of port styles. While not as prestigious as Taylor's or Graham's, they offer reliable quality at accessible prices."
+    }
+  ],
+  "relatedWines": [
+    "croft-pink-rose-port",
+    "sandeman-ruby-port"
+  ],
+  "awards": [],
+  "metaTitle": "Offley Rosé Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Offley Rosé Port. 84/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

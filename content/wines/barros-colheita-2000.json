@@ -1,0 +1,79 @@
+{
+  "slug": "barros-colheita-2000",
+  "name": "Barros Colheita 2000",
+  "producer": "Barros",
+  "category": "colheita-port",
+  "subcategory": null,
+  "year": 2000,
+  "rating": 91,
+  "priceRange": {
+    "low": 30,
+    "high": 50
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/barros-colheita-2000.png",
+  "tastingNotes": {
+    "appearance": "Warm amber-gold with a clear, bright rim",
+    "nose": "Caramel, toasted almond, dried apricot, vanilla, light honey, and a subtle herbal note",
+    "palate": "Smooth and approachable — butterscotch, walnut, raisin, gentle spice, with a creamy texture and balanced sweetness",
+    "finish": "Medium-long, warm and nutty with lingering caramel and dried fruit"
+  },
+  "flavorProfile": [
+    "caramel",
+    "toasted almond",
+    "dried apricot",
+    "butterscotch",
+    "walnut"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Apple crumble with custard",
+    "Wensleydale cheese",
+    "Caramel flan",
+    "Toasted walnuts with honey"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Barros Colheita 2000 is a single-harvest tawny that offers an excellent introduction to the colheita category at a relatively accessible price point. Barros has long been one of the more underrated port houses, overshadowed by the larger British-founded houses, but their colheita program delivers consistent quality and genuine value.\n\nThe nose is inviting and warm, with caramel, toasted almond, and dried apricot forming a classic tawny profile, complemented by vanilla, light honey, and a subtle herbal note that adds a touch of interest. On the palate, the wine is smooth and approachable, with butterscotch, walnut, raisin, and gentle spice creating a comforting, almost nostalgic drinking experience. The texture is creamy, and the sweetness is well-balanced — present but not overwhelming.\n\nThe finish is medium-long, warm and nutty, with lingering caramel and dried fruit. It does not have the extraordinary complexity or length of the finest colheitas from Kopke or Graham's, but it delivers satisfying quality at every moment.\n\nBarros Colheita 2000 is an ideal gateway colheita. Its approachable character and reasonable price make it perfect for drinkers transitioning from aged tawnies to single-harvest bottlings. It is also an excellent gift — a port from the year 2000 carries a certain millennial significance that adds to the occasion.",
+  "whyWeLoveIt": "An approachable, well-priced colheita that proves you do not need to spend a fortune to enjoy single-harvest tawny port.",
+  "producerInfo": "Barros Almeida was founded in 1913 and has been producing port wine for over a century. While less internationally prominent than the British-founded houses, Barros has built a strong reputation for their aged tawnies and colheitas, maintaining extensive reserves of old wines in their lodges in Vila Nova de Gaia. The house is now part of the Sogevinus group.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/barros-colheita-2000/123043",
+      "price": 37.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/barros-colheita-2000",
+      "price": 34
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00BARCL00",
+      "price": 44.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Barros a good port producer?",
+      "answer": "Yes. Barros is one of the more underrated port houses, particularly strong in the aged tawny and colheita categories. While less internationally famous than Graham's, Taylor's, or Fonseca, Barros consistently delivers excellent quality at competitive prices. They are a favorite among port enthusiasts who appreciate value."
+    },
+    {
+      "question": "What makes the year 2000 special for this colheita?",
+      "answer": "The 2000 vintage in the Douro produced wines of good concentration and balance. Several major houses declared 2000 as a vintage year. Beyond wine quality, colheitas from the year 2000 carry a millennial significance that makes them popular gifts for birthdays, anniversaries, and other milestones associated with that year."
+    },
+    {
+      "question": "How does a colheita compare in price to a 20 Year Tawny?",
+      "answer": "Colheitas often represent better value than their aged tawny equivalents. A colheita with 20+ years of aging may cost less than a 20 Year Tawny from the same house, because colheitas are less well-known and less heavily marketed. Barros Colheita 2000 is a particularly strong value proposition in this regard."
+    }
+  ],
+  "relatedWines": [
+    "andresen-colheita-2003",
+    "dows-colheita-2002",
+    "kopke-colheita-1998"
+  ],
+  "awards": [],
+  "metaTitle": "Barros Colheita 2000 Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Barros Colheita 2000 port. 91/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "warres-vintage-2016",
+  "name": "Warre's Vintage Port 2016",
+  "producer": "Warre's",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2016,
+  "rating": 94,
+  "priceRange": {
+    "low": 65,
+    "high": 95
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/warres-vintage-2016.png",
+  "tastingNotes": {
+    "appearance": "Dense purple-black with a fine violet edge",
+    "nose": "Ripe black cherry, wild herbs, crushed violets, dark chocolate, black tea, granite dust",
+    "palate": "Elegant and perfumed — black plum, pomegranate, dark spice, fine-grained tannins, floral lift",
+    "finish": "Long and graceful with a perfumed quality, fading through violet, spice, and mineral"
+  },
+  "flavorProfile": [
+    "black cherry",
+    "violets",
+    "dark chocolate",
+    "pomegranate",
+    "herbs"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Best cellared",
+    "Mature cheese when ready",
+    "On its own"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Warre's 2016 Vintage Port is a wine of remarkable elegance and perfume. Among the major Symington Family Estates releases, Warre's has always occupied the middle ground between Graham's opulence and Dow's austerity, and this 2016 vintage captures that balance beautifully. It is a port that combines power with grace in equal measure.\n\nThe nose is hauntingly beautiful. Ripe black cherry and wild herbs are joined by crushed violets, dark chocolate, black tea, and a granite dust minerality that speaks to the terroir of Quinta da Cavadinha. There is a perfumed quality to the aromatics that sets Warre's apart. On the palate, the wine is elegant and perfumed, with black plum and pomegranate providing the fruit core, dark spice adding complexity, and fine-grained tannins providing structure without aggression. A floral lift carries through the mid-palate, maintaining freshness.\n\nThe finish is long and graceful, with a perfumed quality that fades through violet, spice, and mineral. It is a finish that invites contemplation, that makes you close your eyes and pay attention. The tannins are present but refined, suggesting good cellaring potential without the intimidating austerity of a young Dow's.\n\nWarre's 2016 is arguably the most elegant vintage port released that year. While it may lack the sheer power of Taylor's or the voluptuous richness of Graham's, its perfume and grace make it a wine of rare beauty. For those who value finesse over force, this is an exceptional choice.",
+  "whyWeLoveIt": "The most elegant of the 2016 vintage ports, where perfume and grace triumph over sheer power.",
+  "producerInfo": "Warre's is the oldest British port house, established in 1670 by English merchants. The house is known for an elegant, perfumed style that sits between Graham's richness and Dow's austerity. Part of the Symington Family Estates, Warre's owns Quinta da Cavadinha in the Cima Corgo, one of the most beautifully situated vineyards in the Douro.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/warres-vintage-port-2016/123018",
+      "price": 69.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/warres-vintage-port-2016",
+      "price": 67
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00WARRV16",
+      "price": 79.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What makes Warre's vintage port style different?",
+      "answer": "Warre's occupies an elegant middle ground among the Symington houses. Their vintage ports tend to be more perfumed and graceful than Graham's (which is lusher) or Dow's (which is drier). The floral, violet-scented character is a Warre's signature that adds a distinctive beauty to their wines."
+    },
+    {
+      "question": "Is Warre's 2016 good value compared to other vintage ports?",
+      "answer": "Yes. Warre's vintage ports are typically priced below Graham's and Taylor's, despite delivering comparable quality. The house's lower commercial profile compared to those two names keeps prices attractive for informed buyers."
+    },
+    {
+      "question": "How long should I cellar Warre's 2016?",
+      "answer": "Warre's elegant style often makes their vintage ports more approachable somewhat earlier than Dow's or Taylor's. Expect this wine to start showing well around 2035-2040, though it will continue to develop complexity through at least 2060."
+    }
+  ],
+  "relatedWines": [
+    "grahams-vintage-2016",
+    "dows-vintage-2016",
+    "fonseca-vintage-2017",
+    "warres-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Warre's 2016 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Warre's 2016 Vintage Port. 94/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

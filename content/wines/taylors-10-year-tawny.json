@@ -1,0 +1,79 @@
+{
+  "slug": "taylors-10-year-tawny",
+  "name": "Taylor's 10 Year Old Tawny Port",
+  "producer": "Taylor's",
+  "category": "tawny-port",
+  "subcategory": "10-year",
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 20,
+    "high": 28
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-10-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Bright tawny amber with golden-copper glints",
+    "nose": "Roasted hazelnut, butterscotch, peach compote, light cinnamon",
+    "palate": "Smooth toffee, toasted walnut, dried pear, gentle baking spice",
+    "finish": "Medium-long with a clean, dry edge and lingering warmth"
+  },
+  "flavorProfile": [
+    "hazelnut",
+    "butterscotch",
+    "dried pear",
+    "toffee"
+  ],
+  "body": "medium",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Almond cake",
+    "Brie cheese",
+    "Roasted pear dessert",
+    "Crème caramel"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Taylor's 10 Year Old Tawny Port reflects the house's characteristically drier, more structured style. Where some 10-year tawnies lean into sweetness, Taylor's holds back with measured restraint, producing a wine that feels more composed and food-friendly. This is very much a tawny designed for versatility.\n\nThe nose offers roasted hazelnut and butterscotch at the forefront, with peach compote and a dusting of cinnamon adding dimension. It is an immediately appealing bouquet that avoids the one-note sweetness trap. On the palate, smooth toffee and toasted walnut are balanced by dried pear and gentle baking spice. The texture is silky but never heavy, and there is an almost saline quality to the mid-palate that adds interest.\n\nThe finish is where Taylor's house style announces itself most clearly. There is a clean, dry edge to the conclusion that separates this from the more overtly sweet offerings of other houses. The warmth lingers without cloying, making it a port that invites the next sip rather than demanding a pause.\n\nFor those who prefer their tawny port on the drier, more structured side, Taylor's 10 Year Old is hard to beat at this price. It is an excellent starting point for exploring the house's impressive tawny range, and it punches well above its weight in terms of refinement.",
+  "whyWeLoveIt": "Taylor's signature dry elegance makes this the most structured and food-friendly 10-year tawny on the market.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. The house is known for its dry, structured style and owns the legendary Quinta de Vargellas and Quinta de Terra Feita. Taylor's vintage ports are considered among the finest produced, and their tawny range carries the same exacting standards.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-10-year-tawny-port/123005",
+      "price": 22.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-10-year-tawny-port",
+      "price": 20.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYL10T",
+      "price": 24.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does Taylor's 10 Year compare to Graham's 10 Year?",
+      "answer": "Taylor's tends to be drier and more structured, with a cleaner finish, while Graham's is richer and sweeter with more overt butterscotch character. Both are excellent; the choice comes down to whether you prefer elegance (Taylor's) or richness (Graham's)."
+    },
+    {
+      "question": "Is Taylor's 10 Year Tawny good for cooking?",
+      "answer": "While it certainly works in cooking, this wine is refined enough that we recommend drinking it rather than cooking with it. For cooking purposes, a fine ruby or basic tawny would be more economical."
+    },
+    {
+      "question": "Can I serve Taylor's 10 Year Tawny as an aperitif?",
+      "answer": "Yes, its drier style makes it one of the better tawny ports for aperitif service. Serve it well-chilled at around 10-12°C for an aperitif, or at 12-14°C with dessert."
+    }
+  ],
+  "relatedWines": [
+    "taylors-20-year-tawny",
+    "grahams-10-year-tawny",
+    "niepoort-10-year-tawny",
+    "dows-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's 10 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's 10 Year Old Tawny Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

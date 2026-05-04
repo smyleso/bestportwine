@@ -1,0 +1,80 @@
+{
+  "slug": "fonseca-lbv",
+  "name": "Fonseca Late Bottled Vintage Port",
+  "producer": "Fonseca",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 89,
+  "priceRange": {
+    "low": 16,
+    "high": 22
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/fonseca-lbv.png",
+  "tastingNotes": {
+    "appearance": "Dense purple-ruby with a vibrant magenta rim",
+    "nose": "Ripe blackberry, black plum, exotic spice, dark rose, cocoa butter",
+    "palate": "Lush and generous — bramble fruit, cassis, dark chocolate, warm spice, round tannins",
+    "finish": "Medium-long with rich fruit, chocolate, and a warm, enveloping sweetness"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "black plum",
+    "dark chocolate",
+    "exotic spice",
+    "cassis"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Chocolate torte",
+    "Grilled lamb chops",
+    "Aged cheddar",
+    "Spiced desserts"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Fonseca's Late Bottled Vintage Port brings the house's famously lush, exotic style to the LBV category with predictably delicious results. This is a port that leads with fruit and generosity, offering immediate pleasure without apology. It is Fonseca in miniature.\n\nThe nose is rich and inviting, with ripe blackberry and black plum joined by exotic spice, dark rose, and cocoa butter. The exotic quality is distinctively Fonseca, hinting at the opulent vintage ports the house is celebrated for. On the palate, the wine is lush and generous, with bramble fruit and cassis forming a sweet, concentrated core. Dark chocolate and warm spice add depth, while round tannins provide just enough structure to keep the wine balanced.\n\nThe finish is medium-long with rich fruit, chocolate, and a warm, enveloping sweetness. It is the kind of finish that wraps around you like a blanket on a cold evening.\n\nFonseca's LBV is the choice for those who want maximum richness and fruit from their everyday port. It is sweeter and more generous than Taylor's LBV, more exotic than Graham's, and more intense than Warre's. If you prize opulence and immediate pleasure, Fonseca delivers abundantly. It pairs especially well with chocolate desserts, where the wine's own chocolate notes create a harmonious partnership.",
+  "whyWeLoveIt": "Fonseca's exotic, voluptuous character compressed into an LBV of remarkable richness and immediate pleasure.",
+  "producerInfo": "Fonseca is one of the most revered port houses, known for producing some of the richest and most opulent wines in the Douro. Part of the Fladgate Partnership alongside Taylor's and Croft, Fonseca benefits from access to exceptional vineyard sources while maintaining a style that is uniquely generous and exotic.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/fonseca-lbv-port/123028",
+      "price": 17.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/fonseca-lbv-port",
+      "price": 16.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00FONLBVP",
+      "price": 19.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Fonseca LBV the same quality as Fonseca Bin 27?",
+      "answer": "They are different categories. Fonseca's LBV is a single-vintage wine aged 4-6 years in cask, offering more complexity and structure. Bin 27 is a multi-vintage reserve ruby, blended for consistency and immediate drinking. Both are excellent, but the LBV has more depth and development."
+    },
+    {
+      "question": "What chocolate pairs best with Fonseca LBV?",
+      "answer": "Dark chocolate with 60-70% cocoa content is ideal. The wine's own chocolate and exotic spice notes create beautiful harmony. Avoid very sweet milk chocolate, which can make the pairing cloying, and very bitter 85%+ chocolate, which can clash."
+    },
+    {
+      "question": "Does Fonseca LBV improve with age?",
+      "answer": "Standard filtered LBV is designed for immediate enjoyment. If you have an unfiltered version, it can benefit from 2-4 years of additional bottle aging. Check the label for filtration information."
+    }
+  ],
+  "relatedWines": [
+    "grahams-lbv",
+    "fonseca-bin-27-reserve",
+    "fonseca-vintage-2017",
+    "taylors-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Fonseca LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Fonseca Late Bottled Vintage Port. 89/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

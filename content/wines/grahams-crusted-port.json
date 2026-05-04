@@ -1,0 +1,80 @@
+{
+  "slug": "grahams-crusted-port",
+  "name": "Graham's Crusted Port",
+  "producer": "Graham's",
+  "category": "crusted-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 20,
+    "high": 28
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-crusted-port.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-purple, slightly hazy with fine sediment",
+    "nose": "Rich blackberry, dark cherry, dark chocolate, warm spice, dried herbs, hint of leather",
+    "palate": "Full and concentrated — cassis, black plum, dark chocolate, firm tannins, good structure, hints of coffee",
+    "finish": "Long with dark fruit, chocolate, and building tannins that recall young vintage port"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "dark cherry",
+    "dark chocolate",
+    "cassis",
+    "coffee"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Strong hard cheeses",
+    "Dark chocolate truffles",
+    "Slow-braised meats",
+    "Rich chocolate desserts"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Graham's Crusted Port is the best-kept secret in the port world. Crusted port is a multi-vintage blend that is bottled unfiltered and unfined, designed to throw a sediment, or crust, in the bottle. The result is a wine that offers much of the character and structure of a vintage port at a fraction of the price. Graham's version is one of the finest examples available.\n\nThe nose is richly layered, with blackberry and dark cherry joined by dark chocolate, warm spice, dried herbs, and a hint of leather. There is a depth and complexity here that rivals many LBVs and approaches the character of young vintage port. On the palate, the wine is full and concentrated, with cassis and black plum providing generous fruit, dark chocolate adding richness, and firm tannins providing genuine structure. Hints of coffee add further complexity.\n\nThe finish is long with dark fruit, chocolate, and building tannins that recall young vintage port. This is a wine with real substance and presence.\n\nGraham's Crusted Port is the thinking drinker's alternative to LBV. It offers more concentration, more structure, and more aging potential at a similar price point. The trade-off is that it requires decanting due to its unfiltered nature, but that small effort is richly rewarded. For anyone who loves the idea of vintage port but cannot justify the price or the decades of cellaring, crusted port is the answer.",
+  "whyWeLoveIt": "The best value in serious port, delivering vintage port character at an LBV price — the port world's best-kept secret.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Their crusted port receives particular attention, blended from high-quality vintages and bottled unfiltered to develop in the bottle. The result is one of the finest crusted ports available.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-crusted-port/123056",
+      "price": 22.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-crusted-port",
+      "price": 21
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAHCRP",
+      "price": 25.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is crusted port?",
+      "answer": "Crusted port is a multi-vintage blend that is bottled unfiltered, allowing it to develop a sediment, or crust, in the bottle over time. It combines the character of vintage port (unfiltered, bottle-aged) with the accessibility of multi-vintage blending. It must be decanted before serving."
+    },
+    {
+      "question": "Do I need to decant Graham's Crusted Port?",
+      "answer": "Yes, always. Crusted port is unfiltered and will have sediment in the bottle. Stand the bottle upright for 24-48 hours before serving, then decant carefully into a clean decanter, stopping when you see sediment near the neck."
+    },
+    {
+      "question": "How does crusted port compare to LBV?",
+      "answer": "Crusted port is generally more concentrated and structured than filtered LBV, with more aging potential. The key difference is that crusted port is unfiltered and requires decanting. Think of it as sitting between LBV and vintage port in the quality hierarchy, at a price closer to LBV."
+    }
+  ],
+  "relatedWines": [
+    "fonseca-crusted-port",
+    "dows-crusted-port",
+    "grahams-lbv",
+    "grahams-six-grapes-reserve"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's Crusted Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's Crusted Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

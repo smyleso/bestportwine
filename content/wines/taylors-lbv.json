@@ -1,0 +1,80 @@
+{
+  "slug": "taylors-lbv",
+  "name": "Taylor's Late Bottled Vintage Port",
+  "producer": "Taylor's",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 16,
+    "high": 22
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-lbv.png",
+  "tastingNotes": {
+    "appearance": "Deep garnet-ruby with a narrow purple rim",
+    "nose": "Black cherry, cassis, dark spice, crushed herbs, subtle floral lift",
+    "palate": "Structured and firm — blackberry, plum, bitter chocolate, cedar, fine-grained tannins",
+    "finish": "Medium-long with a distinctive dry edge, dark fruit, and mineral undertone"
+  },
+  "flavorProfile": [
+    "black cherry",
+    "cassis",
+    "bitter chocolate",
+    "cedar",
+    "plum"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Dark chocolate desserts",
+    "Blue cheese",
+    "Roast beef",
+    "Game meats"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Taylor's Late Bottled Vintage Port is a benchmark LBV that carries the house's trademark structure and dry elegance into the everyday port category. This is not a wine that tries to be all things to all people. Instead, it offers a clear, uncompromising expression of Taylor's style at an accessible price point.\n\nThe nose presents black cherry and cassis alongside dark spice, crushed herbs, and a subtle floral lift. There is a freshness and definition here that sets Taylor's LBV apart from the more overtly fruity competition. On the palate, the wine is structured and firm, with blackberry and plum supported by bitter chocolate, cedar, and fine-grained tannins. The texture is more serious than most LBVs, hinting at the style of the house's vintage port without the concentration.\n\nThe finish carries Taylor's distinctive dry edge, with dark fruit and a mineral undertone that clean the palate effectively. This dryness makes the wine exceptionally food-friendly, pairing as comfortably with savory dishes as with desserts.\n\nTaylor's LBV is the wine to choose when you want port with your dinner rather than just after it. The structured, drier style makes it more versatile than sweeter competitors, and the quality is impeccable. For regular port drinking, it is hard to beat.",
+  "whyWeLoveIt": "Taylor's house elegance distilled into an everyday LBV that works as well with dinner as it does with dessert.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. The house applies the same exacting standards to its LBV as to its premium wines, producing one of the most consistently praised and widely available examples of the category.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-lbv-port/123026",
+      "price": 17.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-lbv-port",
+      "price": 16.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYLLBV",
+      "price": 19.99
+    }
+  },
+  "faq": [
+    {
+      "question": "Is Taylor's LBV unfiltered?",
+      "answer": "Taylor's produces both filtered and unfiltered versions of their LBV, depending on the market. The unfiltered version can throw sediment and benefits from decanting. Check the label to determine which version you have."
+    },
+    {
+      "question": "Can Taylor's LBV improve with aging?",
+      "answer": "Filtered LBV is designed for immediate consumption. Unfiltered LBV, however, can benefit from a few years of additional bottle aging, developing more complexity and softening the tannins. The filtered version will remain consistent but will not improve significantly."
+    },
+    {
+      "question": "What food goes best with Taylor's LBV?",
+      "answer": "Taylor's drier LBV style is particularly good with savory foods. Try it with blue cheese, roast beef, game meats, or grilled lamb. For dessert pairings, dark chocolate works best, as the wine's dry edge can clash with very sweet desserts."
+    }
+  ],
+  "relatedWines": [
+    "grahams-lbv",
+    "fonseca-lbv",
+    "taylors-first-estate-reserve",
+    "taylors-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's Late Bottled Vintage Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "dows-colheita-2002",
+  "name": "Dow's Colheita 2002",
+  "producer": "Dow's",
+  "category": "colheita-port",
+  "subcategory": null,
+  "year": 2002,
+  "rating": 92,
+  "priceRange": {
+    "low": 35,
+    "high": 55
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/dows-colheita-2002.png",
+  "tastingNotes": {
+    "appearance": "Warm amber with a golden-olive rim, clear and luminous",
+    "nose": "Toasted almond, butterscotch, dried apricot, orange peel, light cedar, and a subtle smoky note",
+    "palate": "Refined and structured — caramel, walnut, dried fruit, clove, with a characteristic dry edge and fine acidity",
+    "finish": "Long and clean, with toasted nut, dried orange, and a distinctive dry, mineral close"
+  },
+  "flavorProfile": [
+    "toasted almond",
+    "butterscotch",
+    "dried apricot",
+    "orange peel",
+    "walnut"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Almond tart",
+    "Aged Comte cheese",
+    "Panna cotta",
+    "Dried fruit and nut platter"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Dow's Colheita 2002 is a single-harvest tawny that beautifully translates the house's signature dry, structured style into the oxidative aging format. Where some colheitas lean heavily into caramel sweetness, Dow's maintains the drier, more austere character that has defined the house for over two centuries, resulting in a wine of remarkable elegance and restraint.\n\nThe nose opens with toasted almond and butterscotch, followed by dried apricot, orange peel, light cedar, and a subtle smoky note that adds intrigue. It is less overtly sweet on the nose than many colheitas, which immediately signals Dow's house character. On the palate, the wine is refined and structured, with caramel, walnut, and dried fruit forming the core, complemented by clove and the characteristic dry edge that is Dow's hallmark. The acidity is fine and well-judged, providing lift and freshness.\n\nThe finish is long and clean, closing with toasted nut, dried orange, and a distinctive mineral dryness that invites the next sip. It is the kind of finish that lingers in the memory as much as on the palate.\n\nThe 2002 vintage was strong in the Douro, and Dow's has used the intervening decades of cask aging to craft a colheita that is both characterful and refined. It is an excellent choice for drinkers who appreciate the tawny style but prefer their port with less overt sweetness.",
+  "whyWeLoveIt": "Dow's trademark dry elegance in a single-harvest tawny — structured, refined, and less sweet than most colheitas.",
+  "producerInfo": "Dow's was founded in 1798 and is one of the most respected names in port, known for a style that is drier and more tannic than most of its peers. The house owns Quinta do Bomfim and Quinta da Senhora da Ribeira, two of the finest estates in the Douro Valley. Dow's is part of the Symington Family Estates.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/dows-colheita-2002/123040",
+      "price": 42.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/dows-colheita-2002",
+      "price": 39
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00DOWCL02",
+      "price": 49.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does a colheita differ from an aged tawny?",
+      "answer": "An aged tawny (10, 20, 30, 40 year) is a blend of wines from multiple years, designed to represent a consistent house style at a target average age. A colheita is from a single harvest year, aged in cask until bottled. Colheitas offer vintage-specific character, while aged tawnies offer consistency and blending complexity."
+    },
+    {
+      "question": "Is Dow's Colheita 2002 drier than other colheitas?",
+      "answer": "Yes. Dow's house style is notably drier and more structured than most port houses, and this carries through to their colheita. While still sweet by table wine standards, it is perceptibly drier than colheitas from houses like Graham's or Kopke."
+    },
+    {
+      "question": "How long will Dow's Colheita 2002 keep after opening?",
+      "answer": "Like all tawny-style ports, colheitas are quite resilient after opening due to their oxidative aging. Expect 3-4 weeks of good drinking if resealed and stored in a cool, dark place. The wine has already spent decades exposed to gradual oxidation, so it is not as sensitive to air as ruby or vintage ports."
+    }
+  ],
+  "relatedWines": [
+    "niepoort-colheita-2005",
+    "barros-colheita-2000",
+    "dows-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Dow's Colheita 2002 Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Dow's Colheita 2002 port. 92/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

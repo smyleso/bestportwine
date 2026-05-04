@@ -1,0 +1,79 @@
+{
+  "slug": "grahams-six-grapes-reserve",
+  "name": "Graham's Six Grapes Reserve Port",
+  "producer": "Graham's",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 89,
+  "priceRange": {
+    "low": 15,
+    "high": 20
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-six-grapes-reserve.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-red with a narrow violet rim, youthful and intense",
+    "nose": "Rich dark cherry, ripe plum, dark chocolate, cassis, hints of mint and black pepper",
+    "palate": "Full and generous — dark fruit compote, bitter chocolate, espresso, ripe blackberry with firm but polished tannins",
+    "finish": "Medium-long with lingering chocolate, warm spice, and sweet cherry"
+  },
+  "flavorProfile": [
+    "dark cherry",
+    "chocolate",
+    "plum",
+    "cassis",
+    "espresso"
+  ],
+  "body": "medium-full",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Dark chocolate truffles",
+    "Blue cheese",
+    "Chocolate lava cake",
+    "Grilled lamb chops"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Graham's Six Grapes Reserve Port is one of the most compelling wines in the reserve ruby category, sitting comfortably above basic fine ruby but at a price that remains genuinely accessible. The name references the six grape varieties traditionally used in port production, and the wine itself is a testament to the quality that Graham's achieves even at their entry-level tiers.\n\nThe nose is immediately seductive. Rich dark cherry and ripe plum dominate, but there is a distinct dark chocolate note that is unmistakably Graham's, along with cassis and subtle hints of mint and black pepper that add nuance. On the palate, the wine is full and generous, with dark fruit compote, bitter chocolate, and a touch of espresso forming a satisfying core. The tannins are firm but polished, giving the wine structure without austerity.\n\nThe finish is medium-long, trailing off with warm chocolate, spice, and sweet cherry. It does not have the depth or layered complexity of an LBV or vintage port, but it is not trying to be those things. What it does, it does exceptionally well — delivering rich, fruit-driven pleasure with enough structure to feel serious.\n\nSix Grapes occupies a sweet spot in the port world. It is the wine to reach for when you want something more substantial than a basic ruby but do not want to commit to the price or formality of an LBV. It is equally at home poured casually after a weeknight dinner as it is paired deliberately with chocolate desserts or strong cheese.",
+  "whyWeLoveIt": "The quintessential reserve ruby — rich, chocolatey, and fruit-forward with enough structure to feel serious at a modest price.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's owns several premium quintas including Quinta dos Malvedos and Quinta do Tua. The house is now part of the Symington Family Estates, which has been involved in port production for over 14 generations.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-six-grapes-reserve-port/123030",
+      "price": 16.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-six-grapes-reserve-port",
+      "price": 15.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAH6GR",
+      "price": 18.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is the difference between Graham's Six Grapes and a regular ruby port?",
+      "answer": "Six Grapes is a reserve ruby, which means it is made from higher-quality base wines and aged longer in cask than a standard fine ruby. The result is greater concentration, complexity, and depth. Think of it as the step between basic ruby and LBV."
+    },
+    {
+      "question": "Why is it called Six Grapes?",
+      "answer": "The name refers to the six grape varieties traditionally used in port production in the Douro Valley. In the historical Graham's grading system, 'six grapes' marked the highest quality designation, originally used for wines destined for vintage port."
+    },
+    {
+      "question": "How long does Graham's Six Grapes last after opening?",
+      "answer": "Like most ruby and reserve ruby ports, Six Grapes will keep for about 2-3 weeks after opening if resealed and stored in a cool place. Its fruit-forward character may start to fade after a week, so it is best enjoyed relatively soon after opening."
+    }
+  ],
+  "relatedWines": [
+    "taylors-first-estate-reserve",
+    "fonseca-bin-27-reserve",
+    "grahams-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's Six Grapes Reserve Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's Six Grapes Reserve Port. 89/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

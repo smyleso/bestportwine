@@ -1,0 +1,79 @@
+{
+  "slug": "taylors-vintage-2017",
+  "name": "Taylor's Vintage Port 2017",
+  "producer": "Taylor's",
+  "category": "vintage-port",
+  "subcategory": null,
+  "year": 2017,
+  "rating": 96,
+  "priceRange": {
+    "low": 80,
+    "high": 120
+  },
+  "abv": 20.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-vintage-2017.png",
+  "tastingNotes": {
+    "appearance": "Opaque, inky purple-black with a violet rim",
+    "nose": "Blackcurrant, violets, crushed rock, dark chocolate, eucalyptus, graphite",
+    "palate": "Massively concentrated blackberry, cassis, black cherry, iron, licorice, slate minerality",
+    "finish": "Monumental length with towering tannins, building through layers of dark fruit and mineral"
+  },
+  "flavorProfile": [
+    "blackcurrant",
+    "violets",
+    "dark chocolate",
+    "slate",
+    "licorice"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Aged hard cheeses (after decades of cellaring)",
+    "Dark chocolate (younger)",
+    "Best enjoyed on its own"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Taylor's 2017 Vintage Port is a monumental wine that reaffirms the house's position at the very pinnacle of the port world. The 2017 vintage was universally declared and widely praised, and Taylor's interpretation is among the finest wines produced in the Douro that year. This is a wine built for the long haul, designed to reward patience measured in decades rather than years.\n\nThe nose is breathtaking in its intensity and purity. Blackcurrant and violets are joined by crushed rock, dark chocolate, eucalyptus, and graphite, creating an aromatic profile that is both powerful and precise. There is a mineral quality here that is uniquely Taylor's, a sense of place that transcends the fruit. On the palate, the concentration is staggering. Blackberry, cassis, and black cherry are woven through a framework of iron, licorice, and slate minerality. The tannins are formidable but impeccably fine-grained, promising decades of evolution.\n\nThe finish is where this wine reveals its true class. It is monumental in length, building through layers of dark fruit and mineral rather than simply fading. The tannins tower without aggression, and there is a structural integrity that suggests this wine will be magnificent at 30, 40, or even 50 years of age.\n\nTaylor's 2017 is a wine that demands cellaring. Drinking it now would be like reading the first chapter of a novel and closing the book. For those with the patience and storage to wait, this is one of the finest vintage ports of the modern era and a worthy investment for any serious cellar.",
+  "whyWeLoveIt": "A monumental vintage port that combines Taylor's legendary structure with the extraordinary quality of the 2017 vintage.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. The house is known for its dry, structured style and owns the legendary Quinta de Vargellas and Quinta de Terra Feita. Taylor's vintage ports are considered benchmarks for the category, with the 1963, 1977, 1994, and 2011 vintages among the most celebrated ports ever produced.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-vintage-port-2017/123015",
+      "price": 89.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-vintage-port-2017",
+      "price": 85
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYLV17",
+      "price": 99.99
+    }
+  },
+  "faq": [
+    {
+      "question": "When should I drink Taylor's 2017 Vintage Port?",
+      "answer": "This wine is built for extended cellaring. While it can be sampled now for educational purposes, it will not begin to approach maturity for at least 15-20 years. The optimal drinking window is likely 2040-2070, with the potential to evolve beautifully well beyond that."
+    },
+    {
+      "question": "Do I need to decant Taylor's 2017 Vintage Port?",
+      "answer": "Yes, vintage port must be decanted. As the wine ages, it throws a heavy sediment (the 'crust'). Stand the bottle upright for 24-48 hours before serving, then decant carefully into a clean decanter, stopping when you see sediment approaching the neck."
+    },
+    {
+      "question": "How should I store Taylor's 2017 Vintage Port?",
+      "answer": "Store on its side in a cool (12-15°C), dark, vibration-free environment with consistent temperature and humidity. A proper wine cellar or temperature-controlled wine storage unit is ideal. Avoid storing in a kitchen or anywhere with temperature fluctuations."
+    }
+  ],
+  "relatedWines": [
+    "fonseca-vintage-2017",
+    "grahams-vintage-2016",
+    "quinta-do-noval-vintage-2017",
+    "niepoort-vintage-2017"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's 2017 Vintage Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's 2017 Vintage Port. 96/100 rating, detailed tasting notes, cellaring advice, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

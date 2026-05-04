@@ -1,0 +1,79 @@
+{
+  "slug": "niepoort-colheita-2005",
+  "name": "Niepoort Colheita 2005",
+  "producer": "Niepoort",
+  "category": "colheita-port",
+  "subcategory": null,
+  "year": 2005,
+  "rating": 93,
+  "priceRange": {
+    "low": 40,
+    "high": 60
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/niepoort-colheita-2005.png",
+  "tastingNotes": {
+    "appearance": "Amber-tawny with olive-green highlights at the rim, brilliant clarity",
+    "nose": "Toasted walnut, dried apricot, candied citrus peel, honey, light roasted coffee, and a distinctive mineral edge",
+    "palate": "Complex and vibrant — hazelnut praline, dried fig, orange marmalade, nutmeg, with an elegant acidity that keeps everything lifted",
+    "finish": "Long and persistent, with waves of citrus peel, toasted nut, and a saline minerality"
+  },
+  "flavorProfile": [
+    "walnut",
+    "dried apricot",
+    "citrus peel",
+    "honey",
+    "hazelnut"
+  ],
+  "body": "medium-full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Tarte Tatin",
+    "Manchego cheese",
+    "Creme brulee",
+    "Roasted almonds with sea salt"
+  ],
+  "servingTemp": "12-14°C",
+  "review": "Niepoort Colheita 2005 is a stunning single-harvest tawny that showcases the artisanal brilliance of this family-run house. A colheita is a tawny port from a single year, aged in cask until the producer deems it ready for bottling. With roughly two decades of patient oxidative aging, this 2005 has developed extraordinary depth while retaining the vibrant, mineral-driven character that defines Niepoort.\n\nThe nose is captivating from the first moment. Toasted walnut and dried apricot form the foundation, but it is the layers beneath — candied citrus peel, honey, light roasted coffee, and a distinctive mineral edge — that elevate this beyond standard aged tawny territory. On the palate, the wine is complex and surprisingly vibrant, with hazelnut praline, dried fig, orange marmalade, and nutmeg woven together by an elegant acidity that prevents any sense of heaviness.\n\nThe finish is where this wine truly distinguishes itself. It is long and persistent, with waves of citrus peel, toasted nut, and a saline minerality that is Niepoort's calling card. This mineral quality — almost wet stone — is what separates Niepoort's aged tawnies and colheitas from the more overtly sweet, caramel-driven style of some larger houses.\n\nThe 2005 harvest provided excellent raw material, and Dirk Niepoort's patient stewardship has transformed it into something genuinely memorable. This colheita offers exceptional value for the quality delivered, sitting comfortably alongside wines that cost considerably more.",
+  "whyWeLoveIt": "Niepoort's mineral-driven brilliance in a single-harvest format — complex, vibrant, and utterly distinctive.",
+  "producerInfo": "Niepoort is a family-owned port house founded in 1842, now run by fifth-generation Dirk Niepoort. The house has earned a reputation as one of the most innovative and quality-driven producers in the Douro, known for an artisanal approach that emphasizes terroir, old vines, and minimal intervention. Niepoort's garrafeiras and colheitas are among the most sought-after ports in the world.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/niepoort-colheita-2005/123039",
+      "price": 49.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/niepoort-colheita-2005",
+      "price": 45
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NIEPC05",
+      "price": 54.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What is a colheita port?",
+      "answer": "A colheita is a single-harvest tawny port, aged in cask for a minimum of seven years (though often much longer) before bottling. Unlike blended aged tawnies (10, 20, 30, 40 year), a colheita comes from one specific year, giving it a unique vintage character while still displaying the oxidative, nutty qualities of tawny aging."
+    },
+    {
+      "question": "How does Niepoort Colheita 2005 differ from their 10 Year Tawny?",
+      "answer": "The 10 Year Tawny is a blend of wines from multiple years, designed for consistency. The Colheita 2005 is from a single harvest, giving it a specific vintage character. The colheita also has more aging time, resulting in greater complexity, depth, and a more pronounced mineral character that is Niepoort's signature."
+    },
+    {
+      "question": "Should I drink this now or cellar it?",
+      "answer": "Colheitas are ready to drink on release — their extended cask aging means the wine is fully mature when bottled. Unlike vintage port, colheitas do not improve in bottle. Once opened, store in a cool place and consume within 3-4 weeks."
+    }
+  ],
+  "relatedWines": [
+    "kopke-colheita-1998",
+    "dows-colheita-2002",
+    "niepoort-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Niepoort Colheita 2005 Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Niepoort Colheita 2005 port. 93/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

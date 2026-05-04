@@ -1,0 +1,80 @@
+{
+  "slug": "taylors-30-year-tawny",
+  "name": "Taylor's 30 Year Old Tawny Port",
+  "producer": "Taylor's",
+  "category": "tawny-port",
+  "subcategory": "30-year",
+  "year": null,
+  "rating": 95,
+  "priceRange": {
+    "low": 85,
+    "high": 115
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/taylors-30-year-tawny.png",
+  "tastingNotes": {
+    "appearance": "Deep olive-amber with a translucent mahogany core",
+    "nose": "Espresso, burnt caramel, aged leather, aromatic cedarwood, dried apricot, beeswax",
+    "palate": "Intensely layered — bitter chocolate, brazil nut, quince paste, clove, cigar box, honeyed oak",
+    "finish": "Exceptionally long with a trademark dry grip, fading through waves of coffee and spice"
+  },
+  "flavorProfile": [
+    "espresso",
+    "bitter chocolate",
+    "quince",
+    "cedarwood",
+    "brazil nut"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Aged Gouda",
+    "Pecan pie",
+    "Dark chocolate with espresso",
+    "Foie gras terrine"
+  ],
+  "servingTemp": "14-16°C",
+  "review": "Taylor's 30 Year Old Tawny Port is a masterclass in controlled intensity. Three decades in cask have not softened this wine into gentle submission; instead, they have concentrated its character into something deeply compelling and unapologetically structured. This is tawny port for those who want complexity without compromise.\n\nThe aromatics are stunning. Espresso and burnt caramel announce themselves boldly, followed by aged leather, aromatic cedarwood, dried apricot, and beeswax. There is an almost architectural quality to the nose, with each element occupying its own distinct space. On the palate, the complexity deepens further. Bitter chocolate and brazil nut form the core, supported by quince paste, clove, and a cigar box quality that is unmistakably Taylor's. Honeyed oak provides a framework rather than overwhelming.\n\nThe finish is where this wine reaches its apex. It is exceptionally long, maintaining Taylor's trademark dry grip throughout. The sweetness of the wine acts as a counterpoint to this dryness, creating a tension that keeps you engaged sip after sip. Coffee and spice fade through multiple waves, each revealing a new facet.\n\nIn a category where many houses produce excellent but sometimes interchangeable 30-year tawnies, Taylor's stands apart through sheer personality. This wine has a point of view, a distinct voice that is both powerful and refined. It represents one of the finest expressions of extended tawny aging available, and it fully justifies its position as one of the benchmark wines in the category.",
+  "whyWeLoveIt": "Taylor's formidable structure survives 30 years of aging intact, producing a tawny of rare intensity and intellectual depth.",
+  "producerInfo": "Taylor's is widely regarded as one of the greatest port houses, with a history stretching back to 1692. The house is known for its dry, structured style and owns the legendary Quinta de Vargellas and Quinta de Terra Feita. Their aged tawny reserves, maintained in the cellars of Vila Nova de Gaia, are among the most treasured stocks in the port trade.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/taylors-30-year-tawny-port/123007",
+      "price": 94.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/taylors-30-year-tawny-port",
+      "price": 89
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00TAYL30T",
+      "price": 99.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How does Taylor's 30 Year compare to Graham's 30 Year?",
+      "answer": "They represent two philosophies of aged tawny. Taylor's is drier, more structured, and more intellectually stimulating, with a focus on complexity and grip. Graham's is richer, sweeter, and more immediately seductive. Both are superb — your preference will depend on whether you favor elegance or opulence."
+    },
+    {
+      "question": "Is the Taylor's 30 Year Tawny suitable as a gift?",
+      "answer": "It is an exceptional gift for any wine lover. The presentation is elegant, and the wine itself offers a genuinely memorable experience. It strikes a perfect balance between being impressive enough for a special occasion and approachable enough for someone who may not be a port specialist."
+    },
+    {
+      "question": "What is the best way to store Taylor's 30 Year Tawny before opening?",
+      "answer": "Store upright in a cool, dark place. Unlike vintage port, tawny port should be stored upright since the cork does not need to stay moist — the wine is ready to drink and will not improve further in bottle. Consume within a year or two of purchase."
+    }
+  ],
+  "relatedWines": [
+    "grahams-30-year-tawny",
+    "taylors-20-year-tawny",
+    "dows-30-year-tawny",
+    "grahams-40-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Taylor's 30 Year Old Tawny Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Taylor's 30 Year Old Tawny Port. 95/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

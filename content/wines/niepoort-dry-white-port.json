@@ -1,0 +1,80 @@
+{
+  "slug": "niepoort-dry-white-port",
+  "name": "Niepoort Dry White Port",
+  "producer": "Niepoort",
+  "category": "white-port",
+  "subcategory": "dry",
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 13,
+    "high": 18
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/niepoort-dry-white-port.png",
+  "tastingNotes": {
+    "appearance": "Pale gold with a brilliant clarity",
+    "nose": "White flowers, citrus blossom, green almond, subtle honey, hint of saline minerality",
+    "palate": "Vibrant and mineral — lemon, white peach, crushed almond, herbal notes, bright acidity",
+    "finish": "Clean and persistent with a distinctive saline mineral edge and citrus freshness"
+  },
+  "flavorProfile": [
+    "white flowers",
+    "citrus",
+    "green almond",
+    "white peach",
+    "mineral"
+  ],
+  "body": "medium",
+  "sweetness": "dry",
+  "foodPairings": [
+    "Fresh oysters",
+    "Grilled sardines",
+    "Goat cheese with herbs",
+    "Tonic water with fresh mint"
+  ],
+  "servingTemp": "8-10°C",
+  "review": "Niepoort's Dry White Port carries the house's distinctive mineral character into the white port category, producing a wine that is more complex and terroir-expressive than most of its competitors. Under Dirk Niepoort's direction, even this aperitif-style wine receives the kind of attention usually reserved for premium bottlings.\n\nThe nose is delicate and layered, with white flowers and citrus blossom joined by green almond, subtle honey, and a hint of saline minerality that is uniquely Niepoort. On the palate, the wine is vibrant and mineral-driven, with lemon and white peach providing fruit, crushed almond adding texture, herbal notes contributing complexity, and bright acidity maintaining freshness throughout.\n\nThe finish is clean and persistent, with a distinctive saline mineral edge and citrus freshness that set this apart from the category norm. It is a finish that recalls the sea, making it a natural partner for shellfish.\n\nNiepoort's Dry White Port is the most interesting wine in its category. While Churchill's may be the benchmark and Taylor's the most widely available, Niepoort offers something different: a white port with genuine terroir character and mineral complexity. For seafood pairings and aperitif service, it is exceptional.",
+  "whyWeLoveIt": "Niepoort's mineral-driven artistry applied to white port, creating the most terroir-expressive aperitif in the category.",
+  "producerInfo": "Niepoort is a small, family-owned port house founded in 1842. Under Dirk Niepoort's visionary leadership, the house applies the same artisanal philosophy to their white port as to their finest vintage releases, producing a wine of uncommon character.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/niepoort-dry-white-port/123049",
+      "price": 14.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/niepoort-dry-white-port",
+      "price": 13.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00NIEPDWP",
+      "price": 16.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What food pairs best with Niepoort Dry White Port?",
+      "answer": "Its saline mineral character makes it an exceptional partner for fresh oysters, grilled sardines, and other seafood. It also works beautifully with goat cheese and herb salads. Serve it ice-cold for maximum refreshment."
+    },
+    {
+      "question": "Is Niepoort Dry White Port widely available?",
+      "answer": "Less so than Churchill's or Taylor's, as Niepoort is a smaller producer. Check specialty wine shops and online retailers for availability."
+    },
+    {
+      "question": "How does Niepoort's white port differ from their ruby and tawny?",
+      "answer": "White port is made from white grape varieties rather than the red grapes used for ruby and tawny. The result is a lighter, more refreshing wine suited to aperitif service. Niepoort's dry white maintains the house's mineral signature but in a completely different flavor profile."
+    }
+  ],
+  "relatedWines": [
+    "churchill-dry-white-port",
+    "taylors-chip-dry-white",
+    "niepoort-ruby-port",
+    "niepoort-10-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Niepoort Dry White Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Niepoort Dry White Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "lbv-vs-vintage-port",
+  "title": "LBV vs Vintage Port: What's the Difference?",
+  "metaTitle": "LBV vs Vintage Port — Key Differences Explained",
+  "metaDescription": "LBV vs Vintage port compared: production, aging, price, and taste. Learn when to choose Late Bottled Vintage versus declared Vintage Port.",
+  "introduction": "<p>Late Bottled Vintage (LBV) and Vintage Port are both single-vintage wines from declared years, but they occupy very different positions in the port wine hierarchy. LBV offers vintage character at an accessible price, while Vintage Port represents the absolute pinnacle of the style.</p><p>Understanding their differences helps you decide when the splurge on Vintage is worth it — and when LBV delivers outstanding value.</p>",
+  "items": ["LBV Port", "Vintage Port"],
+  "criteria": [
+    {
+      "name": "Aging Before Bottling",
+      "description": "Time in barrel",
+      "values": {
+        "LBV Port": "4-6 years in barrel, ready to drink on release",
+        "Vintage Port": "2-3 years in barrel, then decades in bottle"
+      }
+    },
+    {
+      "name": "Aging Potential",
+      "description": "How long it can age in bottle",
+      "values": {
+        "LBV Port": "Best within 5-10 years of release",
+        "Vintage Port": "20-50+ years, improves for decades"
+      }
+    },
+    {
+      "name": "Decanting",
+      "description": "Whether it needs decanting",
+      "values": {
+        "LBV Port": "Usually filtered — no decanting needed",
+        "Vintage Port": "Must decant — heavy sediment from bottle aging"
+      }
+    },
+    {
+      "name": "Flavor Profile",
+      "description": "Taste characteristics",
+      "values": {
+        "LBV Port": "Dark fruit, chocolate, moderate complexity",
+        "Vintage Port": "Intense fruit, layers of complexity, evolving"
+      }
+    },
+    {
+      "name": "Concentration",
+      "description": "Intensity of flavor",
+      "values": {
+        "LBV Port": "Moderate to good concentration",
+        "Vintage Port": "Exceptional concentration, powerful"
+      }
+    },
+    {
+      "name": "Price",
+      "description": "Typical retail cost",
+      "values": {
+        "LBV Port": "$14-28",
+        "Vintage Port": "$55-140+"
+      }
+    },
+    {
+      "name": "Declaration",
+      "description": "When they're produced",
+      "values": {
+        "LBV Port": "Produced most years from single-vintage fruit",
+        "Vintage Port": "Only declared in exceptional years (3-4 per decade)"
+      }
+    },
+    {
+      "name": "Best For",
+      "description": "Ideal use",
+      "values": {
+        "LBV Port": "Weeknight enjoyment, dinner parties, reliable quality",
+        "Vintage Port": "Special occasions, cellaring, collecting, gifts"
+      }
+    }
+  ],
+  "verdict": "<p><strong>LBV Port</strong> is one of the best values in the wine world — serious single-vintage port character for $15-25. It's ready to drink, needs no decanting, and delivers reliably excellent quality. For everyday enjoyment, LBV is hard to beat.</p><p><strong>Vintage Port</strong> is for special occasions and long-term cellaring. The concentration, complexity, and aging potential are on another level, but so is the price. A young Vintage Port needs decades to reach its peak, making it an investment in future pleasure.</p><p>Our advice: keep LBV on hand for regular enjoyment, and buy Vintage Port for milestone occasions or to lay down for the future.</p>",
+  "faq": [
+    {
+      "question": "Is LBV port good?",
+      "answer": "LBV port is excellent — it's one of the best values in the entire wine world. Wines like Graham's LBV and Quinta do Noval LBV offer serious quality and complexity for under $25."
+    },
+    {
+      "question": "Can LBV port age like Vintage port?",
+      "answer": "Most modern LBVs are filtered and ready to drink. They can age 5-10 years but won't develop the complexity of Vintage Port. Traditional unfiltered LBVs (rarer) can age 10-15 years."
+    },
+    {
+      "question": "What year was the last Vintage Port declaration?",
+      "answer": "2017 was widely declared by most major houses. Not every producer declares every vintage year — declarations are reserved for exceptional harvests, typically 3-4 times per decade."
+    }
+  ],
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

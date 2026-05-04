@@ -1,0 +1,80 @@
+{
+  "slug": "grahams-lbv",
+  "name": "Graham's Late Bottled Vintage Port",
+  "producer": "Graham's",
+  "category": "lbv-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 90,
+  "priceRange": {
+    "low": 16,
+    "high": 22
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/grahams-lbv.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby-purple with a narrow garnet rim",
+    "nose": "Ripe blackberry, dark cherry, chocolate fudge, sweet spice, subtle violet",
+    "palate": "Rich and full — plum, blackcurrant, dark chocolate, mocha, velvety tannins",
+    "finish": "Medium-long with warm chocolate, spice, and lingering berry fruit"
+  },
+  "flavorProfile": [
+    "blackberry",
+    "dark chocolate",
+    "plum",
+    "mocha",
+    "blackcurrant"
+  ],
+  "body": "full",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Chocolate cake",
+    "Stilton cheese",
+    "Grilled steak",
+    "Berry desserts"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Graham's Late Bottled Vintage Port is one of the finest examples of the LBV category, delivering a remarkable amount of quality for its modest price. LBV (Late Bottled Vintage) ports are single-vintage wines aged four to six years in cask before bottling, designed to offer vintage port character without the decades of cellaring that traditional vintage port requires.\n\nThe nose is immediately Graham's — rich, generous, and fruit-forward. Ripe blackberry and dark cherry are joined by chocolate fudge, sweet spice, and a subtle violet note that adds refinement. On the palate, the wine is full and satisfying, with plum, blackcurrant, and dark chocolate forming the core, mocha adding depth, and velvety tannins providing structure without harshness. The richness is classic Graham's, but scaled to the LBV format.\n\nThe finish is medium-long with warm chocolate, spice, and lingering berry fruit. It does not have the complexity or length of a true vintage port, but it delivers genuine pleasure and satisfaction.\n\nGraham's LBV is arguably the best wine in its category. It punches well above its price point, offering a taste of the vintage port experience without the investment in either money or cellar time. It is an outstanding everyday port, equally suited to a casual Wednesday evening as to a Sunday dinner party.",
+  "whyWeLoveIt": "The best LBV on the market, delivering genuine vintage port character at an everyday price.",
+  "producerInfo": "W. & J. Graham's was founded in 1820 and is one of the most decorated port houses in the Douro Valley. Known for their rich, opulent style, Graham's applies the same quality-first philosophy to their LBV as to their premium releases, resulting in one of the most consistently acclaimed wines in the category.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/grahams-lbv-port/123025",
+      "price": 17.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/grahams-lbv-port",
+      "price": 16.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00GRAHLBV",
+      "price": 19.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What does LBV mean?",
+      "answer": "LBV stands for Late Bottled Vintage. These are single-vintage ports aged four to six years in cask before bottling, as opposed to vintage ports which are bottled after two years and then aged in bottle for decades. LBV is designed to be ready to drink on release without long cellaring."
+    },
+    {
+      "question": "Does Graham's LBV need to be decanted?",
+      "answer": "Most modern LBVs, including Graham's, are filtered before bottling and do not require decanting. However, some unfiltered LBVs do throw sediment and benefit from decanting. Check the label — if it says 'unfiltered,' decant."
+    },
+    {
+      "question": "How long does Graham's LBV last after opening?",
+      "answer": "LBV ports will remain in good condition for 1-2 weeks after opening when resealed and stored in a cool place. They are less resilient than tawny ports but more forgiving than basic ruby."
+    }
+  ],
+  "relatedWines": [
+    "taylors-lbv",
+    "fonseca-lbv",
+    "grahams-six-grapes-reserve",
+    "grahams-20-year-tawny"
+  ],
+  "awards": [],
+  "metaTitle": "Graham's LBV Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Graham's Late Bottled Vintage Port. 90/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

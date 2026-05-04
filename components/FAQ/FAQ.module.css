@@ -1,0 +1,85 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  margin-bottom: var(--space-xl);
+}
+
+.item {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-lg) 0;
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--charcoal);
+  text-align: left;
+  cursor: pointer;
+  gap: var(--space-md);
+  transition: color var(--transition-fast);
+}
+
+.question:hover {
+  color: var(--wine-stain);
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--wine-stain);
+  font-size: var(--text-xl);
+  transition: transform var(--transition-base);
+}
+
+.iconOpen {
+  transform: rotate(45deg);
+}
+
+.answerWrapper {
+  overflow: hidden;
+}
+
+.answer {
+  padding-bottom: var(--space-lg);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Cream variant for light backgrounds */
+.cream .question {
+  color: var(--charcoal);
+}
+
+.cream .question:hover {
+  color: var(--wine-stain);
+}
+
+.cream .icon {
+  color: var(--wine-stain);
+}
+
+.cream .answer {
+  color: var(--gray-600);
+}
+
+.cream .item {
+  border-color: var(--gray-200);
+}

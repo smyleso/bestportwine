@@ -1,0 +1,78 @@
+{
+  "slug": "croft-pink-rose-port",
+  "name": "Croft Pink Rosé Port",
+  "producer": "Croft",
+  "category": "rose-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 86,
+  "priceRange": {
+    "low": 12,
+    "high": 17
+  },
+  "abv": 19.5,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/croft-pink-rose-port.png",
+  "tastingNotes": {
+    "appearance": "Vibrant salmon-pink with a bright, inviting hue",
+    "nose": "Fresh strawberry, raspberry, cherry blossom, rose petal, hint of candy",
+    "palate": "Light and refreshing — wild strawberry, red currant, cranberry, gentle sweetness, crisp acidity",
+    "finish": "Clean and fresh with lingering berry fruit and a bright, uplifting close"
+  },
+  "flavorProfile": [
+    "strawberry",
+    "raspberry",
+    "cherry blossom",
+    "red currant",
+    "cranberry"
+  ],
+  "body": "light",
+  "sweetness": "medium-sweet",
+  "foodPairings": [
+    "Strawberry desserts",
+    "Light salads",
+    "Tonic water with berries",
+    "Fresh fruit"
+  ],
+  "servingTemp": "4-8°C",
+  "review": "Croft Pink was the wine that invented the rose port category in 2008, and it remains the benchmark for the style. A vibrant, refreshing pink port designed for warm weather and casual enjoyment, it was a bold innovation from one of the oldest port houses. The result is a wine that has broadened the appeal of port to an entirely new audience.\n\nThe nose is immediately appealing, with fresh strawberry and raspberry joined by cherry blossom, rose petal, and a hint of candy. It is unashamedly fun and youthful, with no pretension. On the palate, the wine is light and refreshing, with wild strawberry, red currant, and cranberry providing bright fruit and gentle sweetness balanced by crisp acidity.\n\nThe finish is clean and fresh with lingering berry fruit and a bright, uplifting close. It is a finish designed for warm weather and good company.\n\nCroft Pink is not trying to be a serious wine, and that is entirely the point. It is a joyful, refreshing port that works brilliantly served ice-cold, over ice, or in cocktails. It has introduced countless people to the world of port who might never have considered it, and for that contribution alone it deserves recognition. As a summer aperitif or party wine, it is hard to beat.",
+  "whyWeLoveIt": "The original rose port that created an entire category, delivering joyful, refreshing pleasure in a vibrant pink package.",
+  "producerInfo": "Croft is one of the oldest port houses, founded in 1588. The house made history in 2008 by launching Croft Pink, the world's first rose port. The innovation was a commercial success and has since been imitated by many other producers. Croft is part of the Fladgate Partnership alongside Taylor's and Fonseca.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/croft-pink-rose-port/123052",
+      "price": 13.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/croft-pink-rose-port",
+      "price": 12.5
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00CROFTPK",
+      "price": 15.99
+    }
+  },
+  "faq": [
+    {
+      "question": "How is rose port made?",
+      "answer": "Rose port is made from the same red grape varieties as traditional ruby port, but with limited skin contact to achieve a lighter, pink color. The must is separated from the skins earlier in the process, resulting in a lighter-bodied, more refreshing wine."
+    },
+    {
+      "question": "Should I serve Croft Pink cold?",
+      "answer": "Yes, serve it very cold, around 4-8 degrees Celsius. You can also serve it over ice. Unlike traditional ports, rose port is designed for cold service and refreshment."
+    },
+    {
+      "question": "Is rose port a serious wine?",
+      "answer": "Rose port is designed for fun, casual enjoyment rather than contemplation. It is a legitimate category of port wine, but it occupies a different space from vintage ports or aged tawnies. Think of it as the port equivalent of a refreshing summer cocktail."
+    }
+  ],
+  "relatedWines": [
+    "offley-rose-port",
+    "croft-vintage-2017"
+  ],
+  "awards": [],
+  "metaTitle": "Croft Pink Rosé Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Croft Pink Rosé Port. 86/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

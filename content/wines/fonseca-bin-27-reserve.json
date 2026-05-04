@@ -1,0 +1,79 @@
+{
+  "slug": "fonseca-bin-27-reserve",
+  "name": "Fonseca Bin No. 27 Reserve Port",
+  "producer": "Fonseca",
+  "category": "ruby-port",
+  "subcategory": null,
+  "year": null,
+  "rating": 88,
+  "priceRange": {
+    "low": 13,
+    "high": 18
+  },
+  "abv": 20,
+  "region": "Douro Valley, Portugal",
+  "image": "/images/wines/fonseca-bin-27-reserve.png",
+  "tastingNotes": {
+    "appearance": "Deep ruby with a narrow crimson rim, rich and dense",
+    "nose": "Ripe plum, blackberry jam, wild flowers, mocha, and a touch of warm spice",
+    "palate": "Lush and generous — dark berry fruit, chocolate-covered cherry, fig, cinnamon, with supple tannins",
+    "finish": "Medium-long, warm and fruity with chocolate and lingering berry sweetness"
+  },
+  "flavorProfile": [
+    "plum",
+    "blackberry",
+    "chocolate",
+    "fig",
+    "cinnamon"
+  ],
+  "body": "medium-full",
+  "sweetness": "sweet",
+  "foodPairings": [
+    "Chocolate mousse",
+    "Roquefort cheese",
+    "Sticky toffee pudding",
+    "Spiced nuts"
+  ],
+  "servingTemp": "16-18°C",
+  "review": "Fonseca Bin No. 27 is one of the benchmarks of the reserve ruby category, and for good reason. Named after the bin where the original blend was stored in Fonseca's cellars, this wine has become one of the most recognized and consistently excellent reserve rubies available. It embodies the Fonseca house style — lush, generous, and unapologetically fruit-forward.\n\nThe nose is immediately appealing, with ripe plum and blackberry jam leading the way, accompanied by wild flowers, mocha, and warm spice. There is a certain exotic quality to Fonseca wines that distinguishes them from the more restrained Taylor's or the chocolatey Graham's, and Bin 27 captures this character well. On the palate, the wine is lush and generous, offering dark berry fruit, chocolate-covered cherry, fig, and cinnamon with supple, well-integrated tannins.\n\nThe finish is medium-long, warm and fruity, trailing off with chocolate and lingering berry sweetness. It is not a wine of great complexity, but it delivers consistent, crowd-pleasing pleasure every time.\n\nBin 27 is the reserve ruby to reach for when hosting. Its accessible, fruit-driven character appeals to both port newcomers and experienced drinkers. It pairs beautifully with chocolate desserts and strong cheeses, and its generous personality makes it an excellent after-dinner wine for sharing.",
+  "whyWeLoveIt": "The crowd-pleaser of the reserve ruby world — lush, fruity, and effortlessly enjoyable with a distinct Fonseca personality.",
+  "producerInfo": "Fonseca Guimaraens was founded in 1815 and has established itself as one of the great port houses, known for a style that is more lush and exotic than many of its peers. The house owns Quinta do Panascal and Quinta do Cruzeiro, both in the heart of the Douro Superior. Fonseca is now part of the Taylor Fladgate group.",
+  "affiliateLinks": {
+    "winecom": {
+      "url": "https://www.wine.com/product/fonseca-bin-27-reserve-port/123032",
+      "price": 14.99
+    },
+    "vivino": {
+      "url": "https://www.vivino.com/fonseca-bin-27-reserve-port",
+      "price": 13.99
+    },
+    "amazon": {
+      "url": "https://www.amazon.com/dp/B00FONB27R",
+      "price": 16.99
+    }
+  },
+  "faq": [
+    {
+      "question": "What does Bin 27 mean?",
+      "answer": "The name refers to the specific bin (storage location) in Fonseca's cellars where the original blend of this wine was kept. It became so popular that the name stuck, and Bin No. 27 has been the house's flagship reserve ruby ever since."
+    },
+    {
+      "question": "How does Fonseca Bin 27 compare to Graham's Six Grapes?",
+      "answer": "Both are outstanding reserve rubies at similar price points. Bin 27 is slightly more fruit-forward and lush, with an exotic, floral quality that is distinctly Fonseca. Six Grapes is richer and more chocolatey, with a fuller body. Both are excellent — the choice comes down to personal preference."
+    },
+    {
+      "question": "Can I use Fonseca Bin 27 in cocktails?",
+      "answer": "While it is certainly enjoyable on its own, Bin 27's rich fruit character and accessible sweetness make it a surprisingly good base for port cocktails. It works well in a Port Tonic (port with tonic water and citrus) or as a substitute for red vermouth in certain cocktail recipes."
+    }
+  ],
+  "relatedWines": [
+    "grahams-six-grapes-reserve",
+    "taylors-first-estate-reserve",
+    "fonseca-lbv"
+  ],
+  "awards": [],
+  "metaTitle": "Fonseca Bin No. 27 Reserve Port Review — Rating, Tasting Notes & Where to Buy",
+  "metaDescription": "Read our full review of Fonseca Bin No. 27 Reserve Port. 88/100 rating, detailed tasting notes, food pairings, and the best places to buy online.",
+  "datePublished": "2026-04-30",
+  "dateModified": "2026-04-30"
+}

@@ -1,0 +1,96 @@
+.page {
+  min-height: 100vh;
+}
+
+.hero {
+  padding: var(--space-4xl) 0 var(--space-3xl);
+  background: linear-gradient(135deg, #1C1C2E, #2A2240 60%, #1A1A2A);
+}
+
+.heroContent {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: var(--space-md);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--gray-300);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.body {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-xl);
+}
+
+.intro {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 800px;
+  margin-bottom: var(--space-3xl);
+}
+
+.winesHeading {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  margin-bottom: var(--space-xl);
+}
+
+.otherPrices {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--border-light);
+}
+
+.otherPricesTitle {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.priceLinks {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.priceLink {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.priceLink:hover {
+  border-color: var(--wine-stain);
+  color: var(--wine-stain);
+}
+
+.priceLinkActive {
+  border-color: var(--wine-stain);
+  color: var(--wine-stain);
+  background: rgba(114, 47, 55, 0.06);
+}
